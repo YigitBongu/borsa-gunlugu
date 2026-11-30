@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borsa Günlüğü — 30 Kasım 2026, Pazartesi</title>
+<meta name="description" content="BIST şirket haberleri, KAP bildirimleri, altın ve BES fon takibi — günde iki kez otomatik güncellenir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EFF2F6; --card:#FFFFFF; --ink:#17233A; --muted:#5B6778;
+  --navy:#1F3A6E; --gold:#9C7A1D; --up:#0B8457; --down:#C13A3A;
+  --line:#D9DFE8; --chip:#EAEEF4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);
+  font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--navy);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+
+/* masthead */
+header{background:var(--navy);color:#F4F7FC;padding:22px 0 18px}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(28px,5vw,44px);
+  letter-spacing:-.02em;line-height:1}
+.mast small{display:block;margin-top:6px;color:#B9C6DE;font-size:13px}
+.stamp{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;
+  text-transform:uppercase;border:1.5px solid #C8A94B;color:#E7CE85;
+  padding:6px 12px;border-radius:3px;transform:rotate(-2deg)}
+
+/* piyasa bandı */
+.band{background:#14264A;border-top:1px solid #2C4472;overflow-x:auto;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none}
+.band::-webkit-scrollbar{display:none}
+.band-ic{display:flex;gap:0;min-width:max-content;padding:0 16px}
+.tick{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#DCE5F4;
+  padding:10px 18px;border-right:1px solid #2C4472;white-space:nowrap}
+.tick b{font-weight:600;color:#8FA5CC;margin-right:8px}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--muted)}
+.band .up{color:#4FD79F} .band .down{color:#F08A8A}
+
+/* düzen */
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;padding:24px 0 8px}
+@media(max-width:840px){main{grid-template-columns:1fr}}
+section,.kart{background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:18px;margin-bottom:20px}
+h2{font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;letter-spacing:.01em;
+  padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px;
+  display:flex;align-items:center;gap:8px}
+h2 .say{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;
+  color:var(--muted);margin-left:auto}
+
+/* haber listeleri */
+.ml{list-style:none}
+.ml li{padding:10px 0;border-bottom:1px dashed var(--line)}
+.ml li:last-child{border-bottom:none}
+.ml .b{font-weight:600;font-size:14.5px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px;align-items:center}
+.meta .kay{font-size:12px;color:var(--muted)}
+.chip{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;
+  background:var(--chip);color:var(--navy);padding:2px 7px;border-radius:3px}
+.chip.kat{background:#F3EDDC;color:var(--gold)}
+
+/* özet */
+.ozet{border-left:4px solid var(--gold)}
+.ozet p{font-size:15px}
+
+/* tablolar */
+table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{padding:6px 4px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:500;
+  color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+td.num,th.num{text-align:right;font-family:'IBM Plex Mono',monospace}
+tr:last-child td{border-bottom:none}
+.altlik{font-size:11.5px;color:var(--muted);margin-top:10px}
+
+/* altın kartı */
+.buyuk{font-family:'IBM Plex Mono',monospace;font-size:26px;font-weight:600}
+.buyuk small{font-size:13px;color:var(--muted);font-weight:400}
+.gridd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.gridd div{background:var(--chip);border-radius:6px;padding:8px;text-align:center}
+.gridd b{display:block;font-family:'IBM Plex Mono',monospace;font-size:14px}
+.gridd span{font-size:11px;color:var(--muted)}
+.yorum{margin-top:12px;font-size:13.5px;color:#33415C;border-top:1px dashed var(--line);padding-top:10px}
+
+/* yabancı basın & altın haberleri — görsel ayrım */
+.yabanci{border-left:4px solid var(--navy)}
+.yabanci h2::before{content:"◷ ";color:var(--navy);font-weight:400}
+.altin-h{border-left:4px solid var(--gold)}
+.altin-h h2::before{content:"◆ ";color:var(--gold);font-weight:400}
+
+.ornek-serit{background:#8A1C1C;color:#fff;text-align:center;padding:8px 12px;
+  font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.08em;
+  text-transform:uppercase;font-weight:600}
+footer{padding:16px 0 40px;color:var(--muted);font-size:12.5px;line-height:1.7}
+.bos{color:var(--muted);font-size:13.5px;padding:6px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<div><h1>Borsa Günlüğü</h1>
+<small>30 Kasım 2026, Pazartesi · Son güncelleme 20:25 (TSİ) · Haberler gün boyu birikir, her sabah sıfırlanır</small></div>
+<div class="stamp">Akşam — Yabancı Basın</div>
+</div></header><div class="band"><div class="wrap band-ic"><div class="tick"><b>BIST 100</b>10.944,88 <span class="down">-0,29%</span></div><div class="tick"><b>BIST 30</b>13.763,81 <span class="up">+0,00%</span></div><div class="tick"><b>GRAM ALTIN</b>5.985,70 ₺ <span class="up">+0,75%</span></div><div class="tick"><b>USD/TRY</b>50,8095</div><div class="tick"><b>ONS</b>3.664,20 $</div></div></div><div class="wrap"><main><div><section><h2>KAP Bildirimleri <span class="say">0</span></h2><p class="bos">Bu pencerede BIST 100 şirketlerinden ilgili bildirim bulunamadı (veya KAP kaynağına ulaşılamadı).</p></section><section><h2>Şirket Haberleri <span class="say">0</span></h2><p class="bos">Kaynaklarda BIST 100 şirketleriyle eşleşen yeni haber yok.</p></section><section class="yabanci"><h2>Yabancı Basın <span class="say">25</span></h2><ul class="ml"><li><a class="b" href="https://www.cnbc.com/investingclub/2026/11/30/cramer-likes-this-transport-stock-and-sees-knock-on-benefits-from-anthropics-comeback.html" target="_blank" rel="noopener">Cramer likes this transport stock and sees knock-on benefits from Anthropic&#x27;s comeback</a><div class="meta"><span class="kay">CNBC</span><span class="kay">20:15</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-on-global-rally-miners-lead-gains-5055108" target="_blank" rel="noopener">FTSE 100 today: Stocks flat as miners climb; index edges lower in November</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">20:12</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories" target="_blank" rel="noopener">These AI stocks have risen the most since ChatGPT’s launch four years ago</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">20:11</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/uk-stocks-lower-at-close-of-trade-investingcom-united-kingdom-100-down-007-5056480" target="_blank" rel="noopener">U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 0.07%</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">20:09</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-004-5056479" target="_blank" rel="noopener">Spain stocks higher at close of trade; IBEX 35 up 0.04%</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">20:08</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-056-5056478" target="_blank" rel="noopener">Portugal stocks higher at close of trade; PSI up 0.56%</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">20:08</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-017-5056477" target="_blank" rel="noopener">Netherlands stocks higher at close of trade; AEX up 0.17%</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">20:07</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/jpmorgan-reiterated-this-semi-equipment-stock-as-a-top-pick-at-1997-lows-5056476" target="_blank" rel="noopener">JPMorgan reiterated this semi equipment stock as a top pick at 1997 lows</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">20:07</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/italy-stocks-lower-at-close-of-trade-investingcom-italy-40-unchanged-5056475" target="_blank" rel="noopener">Italy stocks lower at close of trade; Investing.com Italy 40 unchanged</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">20:07</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/analysiswhy-beijing-is-starting-to-worry-about-sliding-stocks-5055183" target="_blank" rel="noopener">Analysis-Why Beijing is starting to worry about sliding stocks</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">20:06</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories" target="_blank" rel="noopener">These were the worst-performing stocks during a November marked by market mood swings</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">20:00</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html" target="_blank" rel="noopener">Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving</a><div class="meta"><span class="kay">CNBC</span><span class="kay">19:50</span></div></li><li><a class="b" href="https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Some Scots in higher council tax bands to get £100 energy payment</a><div class="meta"><span class="kay">BBC Business</span><span class="kay">19:04</span></div></li><li><a class="b" href="https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1" target="_blank" rel="noopener">US tech stocks rise at end of bruising month</a><div class="meta"><span class="kay">FT</span><span class="kay">19:01</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories" target="_blank" rel="noopener">Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">18:48</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories" target="_blank" rel="noopener">Before buying cheap tech stocks, consider this warning sign</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">18:39</span></div></li><li><a class="b" href="https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Chancellor to advise households to consider fixing energy prices ahead of January increase</a><div class="meta"><span class="kay">BBC Business</span><span class="kay">18:11</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories" target="_blank" rel="noopener">This biotech’s stock rocketed 69% after lung-cancer drug outperforms Merck’s Keytruda</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">17:51</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html" target="_blank" rel="noopener">Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting</a><div class="meta"><span class="kay">CNBC</span><span class="kay">17:40</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html" target="_blank" rel="noopener">India’s economy expands 7.9%, making room for a central bank rate hike</a><div class="meta"><span class="kay">CNBC</span><span class="kay">14:06</span></div></li><li><a class="b" href="https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Should I fix my energy bill? Four things to consider as prices soar</a><div class="meta"><span class="kay">BBC Business</span><span class="kay">13:13</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html" target="_blank" rel="noopener">Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations</a><div class="meta"><span class="kay">CNBC</span><span class="kay">09:43</span></div></li><li><a class="b" href="https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Warm hub expecting more users after energy bill rise</a><div class="meta"><span class="kay">BBC Business</span><span class="kay">08:57</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html" target="_blank" rel="noopener">&#x27;Big Modi fan&#x27;: Trump praises Indian prime minister for economy after calling it ‘dead’ last year</a><div class="meta"><span class="kay">CNBC</span><span class="kay">08:11</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html" target="_blank" rel="noopener">China&#x27;s factory activity contracts for a second month in November as economy falters</a><div class="meta"><span class="kay">CNBC</span><span class="kay">05:47</span></div></li></ul></section><section class="altin-h"><h2>Altın Haberleri <span class="say">11</span></h2><ul class="ml"><li><a class="b" href="https://www.cnnturk.com/video/ekonomi/altin/altinda-dusus-surecek-mi-yukselis-mi-gelecek-3499671" target="_blank" rel="noopener">Altında düşüş sürecek mi, yükseliş mi gelecek?</a><div class="meta"><span class="kay">CNN Türk Ekonomi</span><span class="kay">22:39</span></div></li><li><a class="b" href="https://www.investing.com/analysis/golds-recovery-a-deadcat-bounce-200692542" target="_blank" rel="noopener">Was Gold’s Recent Surge a Dead Cat Bounce?</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.investing.com/analysis/gold-options-after-a-44-weekly-gain-what-the-cme-map-shows-200692543" target="_blank" rel="noopener">Gold Options After a 4.4% Weekly Gain: What the CME Map Shows</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.investing.com/analysis/gold-weekly-the-squeeze-is-on-but-the-us-dollar-still-holds-court-200692520" target="_blank" rel="noopener">Gold Weekly: The Squeeze Is On, but the US Dollar Still Holds Court</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.investing.com/analysis/gold-rebounding-off-0382-support-arc-towards-the-05-arc-at-3740-200692519" target="_blank" rel="noopener">Gold: Rebounding off 0.382 Support Arc Towards the 0.5 Arc at $3,740</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.investing.com/analysis/golds-rebound-stalls-near-3700-200692516" target="_blank" rel="noopener">Gold’s Rebound Stalls Near 3,700</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.bloomberght.com/piyasa-ozeti-30-kasim-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796122" target="_blank" rel="noopener">Piyasa özeti: 30 Kasım 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">18:30</span></div></li><li><a class="b" href="https://www.haberturk.com/ekonomi/altin-13-yilin-en-kotu-performansina-kosuyor-2027-beklentileri-neler-3931175" target="_blank" rel="noopener">Altında 13 yılın en kötü performansı</a><div class="meta"><span class="kay">Habertürk Ekonomi</span><span class="kay">12:17</span></div></li><li><a class="b" href="https://www.haberturk.com/ekonomi/turk-altin-in-gelirleri-yuzde-35-yukseldi-3931193" target="_blank" rel="noopener">Türk Altın&#x27;ın gelirleri yüzde 35 yükseldi</a><div class="meta"><span class="kay">Habertürk Ekonomi</span><span class="kay">12:11</span></div></li><li><a class="b" href="https://www.bloomberght.com/altin-risk-istahinin-toparlanmasiyla-istikrar-kazandi-3796055" target="_blank" rel="noopener">Altın, risk iştahının toparlanmasıyla istikrar kazandı</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">10:42</span></div></li><li><a class="b" href="https://www.bloomberght.com/guncel-altin-fiyatlari-30-kasim-2026-pazartesi-gram-ve-ceyrek-altin-ne-kadar-oldu-pkh1-3796030" target="_blank" rel="noopener">Güncel altın fiyatları: 30 Kasım 2026 Pazartesi gram ve çeyrek altın ne kadar oldu?</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">10:00</span></div></li></ul></section></div><aside><div class="kart"><h2>BIST 100 — Günün Uçları</h2>
+<table><thead><tr><th>Yükselen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">QUAGR</span></td><td class="num">1,54</td><td class="num up">+10,00%</td></tr><tr><td><span class="chip">BIENY</span></td><td class="num">13,03</td><td class="num up">+9,96%</td></tr><tr><td><span class="chip">EREGL</span></td><td class="num">32,66</td><td class="num up">+6,73%</td></tr><tr><td><span class="chip">AHGAZ</span></td><td class="num">43,24</td><td class="num up">+2,42%</td></tr><tr><td><span class="chip">IZENR</span></td><td class="num">3,67</td><td class="num up">+1,94%</td></tr></tbody></table>
+<table style="margin-top:12px"><thead><tr><th>Düşen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">KONTR</span></td><td class="num">1,98</td><td class="num down">-10,00%</td></tr><tr><td><span class="chip">SELEC</span></td><td class="num">80,05</td><td class="num down">-9,96%</td></tr><tr><td><span class="chip">KLSER</span></td><td class="num">14,92</td><td class="num down">-7,04%</td></tr><tr><td><span class="chip">SOKM</span></td><td class="num">36,50</td><td class="num down">-6,98%</td></tr><tr><td><span class="chip">AKSA</span></td><td class="num">10,63</td><td class="num down">-6,92%</td></tr></tbody></table></div><div class="kart"><h2>BIST 30 — Günün Uçları</h2>
+<table><thead><tr><th>Yükselen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">EREGL</span></td><td class="num">32,66</td><td class="num up">+6,73%</td></tr><tr><td><span class="chip">GARAN</span></td><td class="num">140,20</td><td class="num up">+1,52%</td></tr><tr><td><span class="chip">TTKOM</span></td><td class="num">46,36</td><td class="num up">+1,05%</td></tr><tr><td><span class="chip">KCHOL</span></td><td class="num">191,00</td><td class="num up">+0,84%</td></tr><tr><td><span class="chip">TUPRS</span></td><td class="num">332,00</td><td class="num up">+0,61%</td></tr></tbody></table>
+<table style="margin-top:12px"><thead><tr><th>Düşen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">KONTR</span></td><td class="num">1,98</td><td class="num down">-10,00%</td></tr><tr><td><span class="chip">HEKTS</span></td><td class="num">1,49</td><td class="num down">-4,49%</td></tr><tr><td><span class="chip">ODAS</span></td><td class="num">3,89</td><td class="num down">-4,42%</td></tr><tr><td><span class="chip">ASTOR</span></td><td class="num">155,00</td><td class="num down">-3,67%</td></tr><tr><td><span class="chip">PETKM</span></td><td class="num">15,07</td><td class="num down">-2,84%</td></tr></tbody></table></div><div class="kart"><h2>Altın</h2><div class="buyuk">5.985,70 ₺ <small>/ gram</small></div><div class="gridd"><div><b class="up">+0,75%</b><span>1 gün</span></div><div><b class="up">+4,74%</b><span>1 hafta</span></div><div><b class="down">-7,32%</b><span>1 ay</span></div></div><p class="altlik">Ons: 3.664,20 $ · USD/TRY: 50,8095 · gram = ons ÷ 31,10 × kur</p></div><div class="kart"><h2>BES Fonlarım</h2><table><thead><tr><th>Fon</th><th class="num">Fiyat</th><th class="num">1G</th><th class="num">1A</th></tr></thead><tbody><tr><td><span class="chip">GEL</span></td><td class="num">0,488756</td><td class="num up">+0,16%</td><td class="num up">+2,71%</td></tr><tr><td><span class="chip">GHA</span></td><td class="num">0,697493</td><td class="num up">+1,27%</td><td class="num down">-5,30%</td></tr></tbody></table><p class="altlik">GEL: GARANTİ EMEKLİLİK VE HAYAT A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU · GHA: GARANTİ EMEKLİLİK VE HAYAT A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU</p></div></aside></main><footer>
+Kaynaklar: KAP, TEFAS, Yahoo Finance ve RSS haber akışları. Bu sayfa otomatik derlenir;
+veriler gecikmeli veya eksik olabilir. İçerik bilgilendirme amaçlıdır, <b>yatırım tavsiyesi değildir</b>.
+<br>Borsa Günlüğü · GitHub Actions ile gün boyu güncellenir. · <a href="./"><b>Geçmiş bültenler →</b></a>
+</footer></div></body></html>
