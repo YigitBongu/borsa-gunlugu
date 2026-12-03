@@ -1,18 +1,31 @@
 {
- "tarih": "2026-12-02",
+ "tarih": "2026-12-03",
  "kap": [
   {
-   "id": "kap-my-SASA-202612021628",
-   "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
-   "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
+   "id": "kap-my-GARAN-202612021929",
+   "baslik": "TÜRKİYE GARANTİ BANKASI A.Ş. — Payların Geri Alınmasına İlişkin Bildirim",
+   "sirket": "TÜRKİYE GARANTİ BANKASI A.Ş.",
    "kodlar": [
-    "SASA"
+    "GARAN"
    ],
    "kategori": "Bildirim",
-   "saat": "16:28",
-   "tarih_iso": "2026-12-02T16:28:00+03:00",
+   "saat": "19:29",
+   "tarih_iso": "2026-12-02T19:29:00+03:00",
    "link": "https://finans.mynet.com/borsa/kaphaberleri/",
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "kap-my-ECZYT-202612021909",
+   "baslik": "ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş. — Şirket Genel Bilgi Formu",
+   "sirket": "ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş.",
+   "kodlar": [
+    "ECZYT"
+   ],
+   "kategori": "Bildirim",
+   "saat": "19:09",
+   "tarih_iso": "2026-12-02T19:09:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   }
  ],
  "sirket": [
@@ -21,8 +34,8 @@
    "baslik": "DEVLET BANKALARI EMEKLİ PROMOSYONU ARALIK 2026: Kamu Bankaları Ne Kadar Emekli Promosyonu Veriyor? Hangi Banka Ne Kadar Emekli Promosyonu Veriyor? Ziraat, Vakıfbank, Halkbank, İş Bankası, Garanti, Denizbank, Yapı Kredi, Akbank, QNB, ING Aralık Ayı Promosyon Tutarları...",
    "kaynak": "CNN Türk Ekonomi",
    "link": "https://www.cnnturk.com/ekonomi/aralik-ayi-emekli-promosyonlari-devlet-bankalari-ne-kadar-emekli-promosyonu-veriyor-hangi-banka-ne-kadar-emekli-promosyonu-veriyor-3499756",
-   "saat": "17:50",
-   "tarih_iso": "2026-12-02T17:50:32+03:00",
+   "saat": "20:27",
+   "tarih_iso": "2026-12-02T20:27:43+03:00",
    "kodlar": [
     "AKBNK",
     "HALKB",
@@ -30,70 +43,32 @@
     "VAKBN",
     "YKBNK"
    ],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
-   "id": "rss-https://www.aa.com.tr/tr/ekonomi/turkcelle-cdpden-cifte-a-notu/4145534",
-   "baslik": "Turkcell'e CDP'den çifte A notu",
-   "kaynak": "AA Ekonomi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkcelle-cdpden-cifte-a-notu/4145534",
-   "saat": "16:14",
-   "tarih_iso": "2026-12-02T16:14:30+03:00",
-   "kodlar": [
-    "TCELL"
-   ],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://www.haberturk.com/ekonomi/enerjisa-uretimin-yeni-ceo-vecfosu-aciklandi-3931832",
-   "baslik": "Enerjisa Üretim’in yeni CEO ve CFO’su açıklandı",
-   "kaynak": "Habertürk Ekonomi",
-   "link": "https://www.haberturk.com/ekonomi/enerjisa-uretimin-yeni-ceo-vecfosu-aciklandi-3931832",
-   "saat": "15:32",
-   "tarih_iso": "2026-12-02T15:32:25+03:00",
-   "kodlar": [
-    "ENJSA"
-   ],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://www.haberturk.com/ekonomi/koc-holding-in-en-genc-ceo-su-geliyor-ozgur-burak-akkol-kac-yasinda-3931567",
-   "baslik": "Koç'un en genç CEO'su olacak",
-   "kaynak": "Habertürk Ekonomi",
-   "link": "https://www.haberturk.com/ekonomi/koc-holding-in-en-genc-ceo-su-geliyor-ozgur-burak-akkol-kac-yasinda-3931567",
-   "saat": "14:56",
-   "tarih_iso": "2026-12-02T14:56:05+03:00",
-   "kodlar": [
-    "KCHOL"
-   ],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://www.bloomberght.com/is-bankasi-dort-dilimli-sendikasyon-temin-etti-3796284",
-   "baslik": "İş Bankası dört dilimli sendikasyon temin etti",
+   "id": "rss-https://www.bloomberght.com/yapi-kredi-portfoy-un-azimut-a-hisse-devri-tamamlandi-3796346",
+   "baslik": "Yapı Kredi Portföy'ün Azimut'a hisse devri tamamlandı",
    "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/is-bankasi-dort-dilimli-sendikasyon-temin-etti-3796284",
-   "saat": "09:46",
-   "tarih_iso": "2026-12-02T09:46:07+03:00",
+   "link": "https://www.bloomberght.com/yapi-kredi-portfoy-un-azimut-a-hisse-devri-tamamlandi-3796346",
+   "saat": "19:42",
+   "tarih_iso": "2026-12-02T19:42:24+03:00",
    "kodlar": [
-    "ISCTR"
+    "YKBNK"
    ],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://www.cnnturk.com/ekonomi/bime-ps5-ne-zaman-gelecek-2026-bim-playstation-5-fiyati-ne-kadar-olacak-3500287",
-   "baslik": "BİM'e PS5 ne zaman gelecek? 2026 BİM PlayStation 5 fiyatı ne kadar olacak?",
-   "kaynak": "CNN Türk Ekonomi",
-   "link": "https://www.cnnturk.com/ekonomi/bime-ps5-ne-zaman-gelecek-2026-bim-playstation-5-fiyati-ne-kadar-olacak-3500287",
-   "saat": "03:11",
-   "tarih_iso": "2026-12-02T03:11:18+03:00",
-   "kodlar": [
-    "BIMAS"
-   ],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   }
  ],
  "makro": [
+  {
+   "id": "rss-https://www.cnnturk.com/ekonomi/aralik-ayi-kira-artis-orani-2026-tuik-2026-aralik-kira-artis-orani-ne-zaman-aciklanacak-kira-zammi-ne-kadar-olacak-tuik-enflasyonu-3500959",
+   "baslik": "ARALIK AYI KİRA ARTIŞ ORANI 2026| TÜİK 2026 Aralık kira artış oranı ne zaman açıklanacak, kira zammı ne kadar olacak? TÜİK enflasyonu TEFE-TÜFE oranı",
+   "kaynak": "CNN Türk Ekonomi",
+   "link": "https://www.cnnturk.com/ekonomi/aralik-ayi-kira-artis-orani-2026-tuik-2026-aralik-kira-artis-orani-ne-zaman-aciklanacak-kira-zammi-ne-kadar-olacak-tuik-enflasyonu-3500959",
+   "saat": "11:53",
+   "tarih_iso": "2026-12-03T11:53:02+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
   {
    "id": "rss-https://www.cnnturk.com/ekonomi/live-son-dakika-kasim-ayi-enflasyon-rakamlari-bugun-aciklanacak-3500942",
    "baslik": "SON DAKİKA... Kasım ayı enflasyon rakamları bugün açıklanacak",
@@ -102,7 +77,27 @@
    "saat": "10:47",
    "tarih_iso": "2026-12-03T10:47:54+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "rss-https://www.aa.com.tr/tr/ekonomi/kamu-alacaklarinin-taksitlendirilmesinde-faiz-indirimine-iliskin-teblig-resmi-gazetede/4146085",
+   "baslik": "Kamu alacaklarının taksitlendirilmesinde faiz indirimine ilişkin tebliğ Resmi Gazete'de",
+   "kaynak": "AA Ekonomi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kamu-alacaklarinin-taksitlendirilmesinde-faiz-indirimine-iliskin-teblig-resmi-gazetede/4146085",
+   "saat": "09:00",
+   "tarih_iso": "2026-12-03T09:00:20+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "rss-https://www.dunya.com/ekonomi/alman-bankasi-2027nin-yol-haritasini-acikladi-iste-altin-dolar-petrol-ve-faiz-tahminleri-haberi-849722",
+   "baslik": "Alman bankası 2027'nin yol haritasını açıkladı! İşte altın, dolar, petrol ve faiz tahminleri...",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/alman-bankasi-2027nin-yol-haritasini-acikladi-iste-altin-dolar-petrol-ve-faiz-tahminleri-haberi-849722",
+   "saat": "08:10",
+   "tarih_iso": "2026-12-03T08:10:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "rss-https://www.bloomberght.com/abdde-butce-gorusmelerinde-iran-savasi-pazarligi-3796358",
@@ -112,7 +107,7 @@
    "saat": "08:07",
    "tarih_iso": "2026-12-03T08:07:33+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "rss-https://www.dunya.com/finans/altin/altin-madenciliginde-maliyet-rekoru-ons-basina-1930-dolar-haberi-849712",
@@ -122,7 +117,7 @@
    "saat": "07:36",
    "tarih_iso": "2026-12-03T07:36:00+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "rss-https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-3-aralik-persembe-doviz-kurlari-haberi-849707",
@@ -132,7 +127,7 @@
    "saat": "07:18",
    "tarih_iso": "2026-12-03T07:18:00+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "rss-https://www.dunya.com/finans/haberler/kuresel-borsalarda-fed-ve-nvidia-baskisi-alti-gunluk-ralli-hiz-kesiyor-haberi-849703",
@@ -142,7 +137,7 @@
    "saat": "06:34",
    "tarih_iso": "2026-12-03T06:34:00+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "rss-https://www.dunya.com/foto-galeri/ekonomi/gram-altinda-iki-kritik-senaryo-gozler-fedin-kararinda-galeri-849700",
@@ -152,7 +147,27 @@
    "saat": "06:02",
    "tarih_iso": "2026-12-03T06:02:00+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "rss-https://www.haberturk.com/ekonomi/bakan-bolat-bae-ile-40-milyar-dolarlik-ticaret-hacmine-ulasmak-icin-calisiyoruz-3931916",
+   "baslik": "'BAE ile hedef 40 milyar dolar'",
+   "kaynak": "Habertürk Ekonomi",
+   "link": "https://www.haberturk.com/ekonomi/bakan-bolat-bae-ile-40-milyar-dolarlik-ticaret-hacmine-ulasmak-icin-calisiyoruz-3931916",
+   "saat": "22:36",
+   "tarih_iso": "2026-12-02T22:36:41+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "rss-https://www.cnnturk.com/ekonomi/kasim-ayi-enflasyon-orani-tuik-kasim-2026-enflasyon-orani-ne-zaman-aciklanacak-kasim-ayi-enflasyon-beklentisi-belli-oldu-3499471",
+   "baslik": "KASIM AYI ENFLASYON ORANI: TÜİK Kasım 2026 Enflasyon Oranı Ne Zaman Açıklanacak? Kasım Ayı Enflasyon Beklentisi Belli Oldu",
+   "kaynak": "CNN Türk Ekonomi",
+   "link": "https://www.cnnturk.com/ekonomi/kasim-ayi-enflasyon-orani-tuik-kasim-2026-enflasyon-orani-ne-zaman-aciklanacak-kasim-ayi-enflasyon-beklentisi-belli-oldu-3499471",
+   "saat": "20:26",
+   "tarih_iso": "2026-12-02T20:26:44+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "rss-https://www.cnnturk.com/ekonomi/aralik-kira-artis-orani-hesaplama-2026-kira-artis-orani-ne-zaman-belli-olacak-aralik-ayi-kira-zammi-ne-kadar-olacak-gozler-enflasyon-3499565",
@@ -162,80 +177,60 @@
    "saat": "19:08",
    "tarih_iso": "2026-12-02T19:08:30+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://tr.investing.com/news/stock-market-news/balderton-iki-yeni-fon-icin-15-milyar-dolar-toplamay-hedefliyor-93CH-4179877",
-   "baslik": "Balderton, iki yeni fon için 1,5 milyar dolar toplamayı hedefliyor",
-   "kaynak": "Investing TR",
-   "link": "https://tr.investing.com/news/stock-market-news/balderton-iki-yeni-fon-icin-15-milyar-dolar-toplamay-hedefliyor-93CH-4179877",
-   "saat": "16:44",
-   "tarih_iso": "2026-12-02T16:44:56+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://tr.investing.com/news/stock-market-news/hisse-senetlerine-yeni-darbe-citi-ocak-aynda-ek-fed-faiz-arts-bekliyor-4179709",
-   "baslik": "Hisse senetlerine yeni darbe: Citi, Ocak ayında ek Fed faiz artışı bekliyor",
-   "kaynak": "Investing TR",
-   "link": "https://tr.investing.com/news/stock-market-news/hisse-senetlerine-yeni-darbe-citi-ocak-aynda-ek-fed-faiz-arts-bekliyor-4179709",
-   "saat": "15:58",
-   "tarih_iso": "2026-12-02T15:58:43+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://www.dunya.com/finans/haberler/dolar-icin-2027-tahmini-geldi-zirve-icin-tarih-verildi-haberi-849643",
-   "baslik": "Dolar için 2027 tahmini geldi! Zirve için tarih verildi",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/haberler/dolar-icin-2027-tahmini-geldi-zirve-icin-tarih-verildi-haberi-849643",
-   "saat": "14:30",
-   "tarih_iso": "2026-12-02T14:30:00+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://www.dunya.com/ekonomi/avrupadan-rus-lngsine-102-milyar-euro-turkiyeye-yeni-sevkiyat-haberi-849641",
-   "baslik": "Avrupa'dan Rus LNG'sine 10,2 milyar euro: Türkiye'ye yeni sevkiyat",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/avrupadan-rus-lngsine-102-milyar-euro-turkiyeye-yeni-sevkiyat-haberi-849641",
-   "saat": "14:23",
-   "tarih_iso": "2026-12-02T14:23:00+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://www.dunya.com/ekonomi/euro-bolgesinde-issizlik-uc-yilin-zirvesinde-haberi-849635",
-   "baslik": "Euro Bölgesi'nde işsizlik üç yılın zirvesinde",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/ekonomi/euro-bolgesinde-issizlik-uc-yilin-zirvesinde-haberi-849635",
-   "saat": "13:45",
-   "tarih_iso": "2026-12-02T13:45:00+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://www.bloomberght.com/borsa-istanbul-bazi-viop-islem-kurallarini-guncelledi-3796289",
-   "baslik": "Borsa İstanbul bazı VİOP işlem kurallarını güncelledi",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/borsa-istanbul-bazi-viop-islem-kurallarini-guncelledi-3796289",
-   "saat": "09:53",
-   "tarih_iso": "2026-12-02T09:53:45+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "rss-https://www.bloomberght.com/dolar-ne-kadar-oldu-2-aralik-2026-dolar-kurunda-son-durum-ne-pkh2-3796277",
-   "baslik": "Dolar ne kadar oldu? 2 Aralık 2026, Dolar kurunda son durum ne?",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/dolar-ne-kadar-oldu-2-aralik-2026-dolar-kurunda-son-durum-ne-pkh2-3796277",
-   "saat": "09:30",
-   "tarih_iso": "2026-12-02T09:30:01+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   }
  ],
  "yabanci": [
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+   "baslik": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+   "saat": "08:47",
+   "tarih_iso": "2026-12-03T08:47:02+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+   "baslik": "Iran threatens to retaliate regionwide if its energy sites are hit",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+   "saat": "08:43",
+   "tarih_iso": "2026-12-03T08:43:28+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-north-chemical-industries-stock-surging-today-93CH-5063306",
+   "baslik": "Why is North Chemical Industries stock surging today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-north-chemical-industries-stock-surging-today-93CH-5063306",
+   "saat": "08:37",
+   "tarih_iso": "2026-12-03T08:37:10+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-northern-star-resources-stock-surging-today-93CH-5063305",
+   "baslik": "Why is Northern Star Resources stock surging today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-northern-star-resources-stock-surging-today-93CH-5063305",
+   "saat": "08:37",
+   "tarih_iso": "2026-12-03T08:37:07+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-061-5063292",
+   "baslik": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.61%",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-061-5063292",
+   "saat": "08:30",
+   "tarih_iso": "2026-12-03T08:30:04+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
   {
    "id": "yab-https://www.investing.com/news/stock-market-news/why-is-tokyo-electric-power-stock-rallying-today-93CH-5063264",
    "baslik": "Why is Tokyo Electric Power stock rallying today?",
@@ -244,7 +239,7 @@
    "saat": "08:08",
    "tarih_iso": "2026-12-03T08:08:03+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "yab-https://www.investing.com/news/stock-market-news/why-is-fast-retailing-stock-sliding-today-93CH-5063263",
@@ -254,7 +249,7 @@
    "saat": "08:08",
    "tarih_iso": "2026-12-03T08:08:00+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "yab-https://www.ft.com/content/a5890d35-103c-4901-8910-4ed29c7af1c1?syn-25a6b1a6=1",
@@ -264,37 +259,7 @@
    "saat": "08:00",
    "tarih_iso": "2026-12-03T08:00:15+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
-  },
-  {
-   "id": "yab-https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
-   "baslik": "‘Playing catch-up’: The 56 watchdogs writing Wall Street’s new rules",
-   "kaynak": "FT",
-   "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
-   "saat": "08:00",
-   "tarih_iso": "2026-12-03T08:00:05+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
-  },
-  {
-   "id": "yab-https://www.investing.com/news/stock-market-news/copper-rebound-faces-ceiling-as-supply-growth-threatens-to-cap-gains-anz-says-5063211",
-   "baslik": "Copper rebound faces ceiling as supply growth threatens to cap gains, ANZ says",
-   "kaynak": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/copper-rebound-faces-ceiling-as-supply-growth-threatens-to-cap-gains-anz-says-5063211",
-   "saat": "07:29",
-   "tarih_iso": "2026-12-03T07:29:28+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
-  },
-  {
-   "id": "yab-https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-korea-taiwan-rally-nvidia-probe-clouds-ai-trade-5063189",
-   "baslik": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
-   "kaynak": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-korea-taiwan-rally-nvidia-probe-clouds-ai-trade-5063189",
-   "saat": "07:02",
-   "tarih_iso": "2026-12-03T07:02:44+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "yab-https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
@@ -304,17 +269,7 @@
    "saat": "05:44",
    "tarih_iso": "2026-12-03T05:44:30+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
-  },
-  {
-   "id": "yab-https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-   "baslik": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-   "kaynak": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-   "saat": "05:09",
-   "tarih_iso": "2026-12-03T05:09:52+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "yab-https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
@@ -324,7 +279,7 @@
    "saat": "04:06",
    "tarih_iso": "2026-12-03T04:06:00+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "yab-https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
@@ -334,7 +289,7 @@
    "saat": "04:05",
    "tarih_iso": "2026-12-03T04:05:00+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "yab-https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
@@ -344,207 +299,117 @@
    "saat": "03:13",
    "tarih_iso": "2026-12-03T03:13:48+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
+   "baslik": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
+   "saat": "02:34",
+   "tarih_iso": "2026-12-03T02:34:08+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+   "baslik": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+   "saat": "02:09",
+   "tarih_iso": "2026-12-03T02:09:21+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "baslik": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "saat": "02:03",
+   "tarih_iso": "2026-12-03T02:03:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+   "baslik": "'I'm on a low income. This economy's like a bin fire'",
+   "kaynak": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+   "saat": "01:48",
+   "tarih_iso": "2026-12-03T01:48:25+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "baslik": "Decision on Rosebank oil field likely to be pushed into next year",
+   "kaynak": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "saat": "01:37",
+   "tarih_iso": "2026-12-03T01:37:03+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "baslik": "Anthropic gives the encryption industry a scare. What investors need to know",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "saat": "01:36",
+   "tarih_iso": "2026-12-03T01:36:39+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+   "baslik": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+   "saat": "00:40",
+   "tarih_iso": "2026-12-03T00:40:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+   "baslik": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+   "saat": "00:37",
+   "tarih_iso": "2026-12-03T00:37:38+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+   "baslik": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+   "saat": "23:25",
+   "tarih_iso": "2026-12-02T23:25:32+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "yab-https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-   "baslik": "Macy's posts sixth straight quarter of comparable sales growth",
+   "baslik": "Macy's stock drops 15% as guidance underwhelms Wall Street",
    "kaynak": "CNBC",
    "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-   "saat": "16:48",
-   "tarih_iso": "2026-12-02T16:48:45+03:00",
+   "saat": "20:39",
+   "tarih_iso": "2026-12-02T20:39:37+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
-   "id": "yab-https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130",
-   "baslik": "Nasdaq 100 futures fall as Nvidia drops after Huang appears before lawmakers",
-   "kaynak": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130",
-   "saat": "16:42",
-   "tarih_iso": "2026-12-02T16:42:44+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.investing.com/news/stock-market-news/ferraris-growth-and-valuation-tradeoff-quality-compounder-at-a-premium-price-93CH-5061687",
-   "baslik": "Ferrari’s growth and valuation tradeoff: quality compounder at a premium price",
-   "kaynak": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/ferraris-growth-and-valuation-tradeoff-quality-compounder-at-a-premium-price-93CH-5061687",
-   "saat": "16:40",
-   "tarih_iso": "2026-12-02T16:40:51+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.investing.com/news/stock-market-news/halozyme-an-undercovered-royalty-growth-compounder-93CH-5061682",
-   "baslik": "Halozyme: an undercovered royalty growth compounder",
-   "kaynak": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/halozyme-an-undercovered-royalty-growth-compounder-93CH-5061682",
-   "saat": "16:40",
-   "tarih_iso": "2026-12-02T16:40:20+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-   "baslik": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
-   "kaynak": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-   "saat": "16:40",
-   "tarih_iso": "2026-12-02T16:40:00+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.investing.com/news/stock-market-news/are-european-renewables-stocks-a-buy-as-analyst-upgrades-clash-with-rate-risks-93CH-5061680",
-   "baslik": "Are European renewables stocks a buy as analyst upgrades clash with rate risks?",
-   "kaynak": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/are-european-renewables-stocks-a-buy-as-analyst-upgrades-clash-with-rate-risks-93CH-5061680",
-   "saat": "16:38",
-   "tarih_iso": "2026-12-02T16:38:51+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.investing.com/news/stock-market-news/vinfast-posts-record-quarterly-revenue-as-ev-deliveries-double-5061025",
-   "baslik": "VinFast posts record revenue as deliveries double, annual loss widens",
-   "kaynak": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/vinfast-posts-record-quarterly-revenue-as-ev-deliveries-double-5061025",
-   "saat": "16:36",
-   "tarih_iso": "2026-12-02T16:36:23+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.investing.com/news/stock-market-news/wedbush-names-applovin-taketwo-and-imax-its-top-media-stocks-for-2027-5061663",
-   "baslik": "Wedbush names AppLovin, Take-Two and IMAX its top media stocks for 2027",
-   "kaynak": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/wedbush-names-applovin-taketwo-and-imax-its-top-media-stocks-for-2027-5061663",
-   "saat": "16:36",
-   "tarih_iso": "2026-12-02T16:36:14+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-   "baslik": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+   "id": "yab-https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html",
+   "baslik": "BlackRock unveils hybrid ETFs to expand access to private markets",
    "kaynak": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-   "saat": "16:30",
-   "tarih_iso": "2026-12-02T16:30:34+03:00",
+   "link": "https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html",
+   "saat": "18:07",
+   "tarih_iso": "2026-12-02T18:07:06+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
-   "baslik": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
-   "kaynak": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
-   "saat": "16:27",
-   "tarih_iso": "2026-12-02T16:27:00+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
-   "baslik": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
-   "kaynak": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
-   "saat": "15:00",
-   "tarih_iso": "2026-12-02T15:00:01+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-   "baslik": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-   "kaynak": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-   "saat": "14:31",
-   "tarih_iso": "2026-12-02T14:31:00+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-   "baslik": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-   "kaynak": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-   "saat": "12:37",
-   "tarih_iso": "2026-12-02T12:37:40+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "baslik": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "kaynak": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "saat": "11:28",
-   "tarih_iso": "2026-12-02T11:28:24+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-   "baslik": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-   "kaynak": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-   "saat": "09:43",
-   "tarih_iso": "2026-12-02T09:43:32+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
-   "baslik": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-   "kaynak": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
-   "saat": "03:42",
-   "tarih_iso": "2026-12-02T03:42:10+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
-   "baslik": "How the ‘Oracle of Omaha’ became the world’s greatest investor",
-   "kaynak": "FT",
-   "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
-   "saat": "03:13",
-   "tarih_iso": "2026-12-02T03:13:22+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-   "baslik": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-   "kaynak": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-   "saat": "03:09",
-   "tarih_iso": "2026-12-02T03:09:36+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-   "baslik": "House passes BAAJA permitting bill sought by energy, tech sectors",
-   "kaynak": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-   "saat": "02:04",
-   "tarih_iso": "2026-12-02T02:04:20+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "yab-https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-   "baslik": "BlackRock turns bullish on US stocks following tech sell-off",
-   "kaynak": "FT",
-   "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-   "saat": "01:06",
-   "tarih_iso": "2026-12-02T01:06:28+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   }
  ],
  "altin_haber": [
@@ -556,7 +421,7 @@
    "saat": "",
    "tarih_iso": "",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "alt-https://www.investing.com/analysis/xauusd-reclaims-3600-but-stays-under-fundamental-pressure-200692750",
@@ -566,47 +431,7 @@
    "saat": "",
    "tarih_iso": "",
    "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
-  },
-  {
-   "id": "alt-https://tr.investing.com/news/stock-market-news/northern-star-gold-fieldsin-revize-teklifi-sonras-neredeyse-uc-haftann-zirvesine-ulast-4180766",
-   "baslik": "Northern Star, Gold Fields’in revize teklifi sonrası neredeyse üç haftanın zirvesine ulaştı",
-   "kaynak": "Investing TR",
-   "link": "https://tr.investing.com/news/stock-market-news/northern-star-gold-fieldsin-revize-teklifi-sonras-neredeyse-uc-haftann-zirvesine-ulast-4180766",
-   "saat": "08:02",
-   "tarih_iso": "2026-12-03T08:02:37+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
-  },
-  {
-   "id": "alt-https://www.investing.com/news/stock-market-news/northern-star-jumps-to-nearly-threeweek-high-after-revised-gold-fields-offer-5063257",
-   "baslik": "Northern Star jumps to nearly three-week high after revised Gold Fields offer",
-   "kaynak": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/northern-star-jumps-to-nearly-threeweek-high-after-revised-gold-fields-offer-5063257",
-   "saat": "08:02",
-   "tarih_iso": "2026-12-03T08:02:37+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
-  },
-  {
-   "id": "alt-https://www.dunya.com/finans/altin/altin-madenciliginde-maliyet-rekoru-ons-basina-1930-dolar-haberi-849712",
-   "baslik": "Altın madenciliğinde maliyet rekoru: Ons başına 1.930 dolar",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/altin/altin-madenciliginde-maliyet-rekoru-ons-basina-1930-dolar-haberi-849712",
-   "saat": "07:36",
-   "tarih_iso": "2026-12-03T07:36:00+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
-  },
-  {
-   "id": "alt-https://www.dunya.com/foto-galeri/ekonomi/gram-altinda-iki-kritik-senaryo-gozler-fedin-kararinda-galeri-849700",
-   "baslik": "Gram altında iki kritik senaryo, gözler Fed'in kararında",
-   "kaynak": "Dünya",
-   "link": "https://www.dunya.com/foto-galeri/ekonomi/gram-altinda-iki-kritik-senaryo-gozler-fedin-kararinda-galeri-849700",
-   "saat": "06:02",
-   "tarih_iso": "2026-12-03T06:02:00+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-03T08:34:29.838865+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "alt-https://www.investing.com/analysis/gold-holds-up-as-the-us-dollars-breakout-waits-for-confirmation-200692719",
@@ -616,7 +441,7 @@
    "saat": "",
    "tarih_iso": "",
    "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "alt-https://www.investing.com/analysis/gold-tests-3550-support-as-strong-us-jobs-data-fuels-rate-hike-bets-200692671",
@@ -626,7 +451,7 @@
    "saat": "",
    "tarih_iso": "",
    "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
    "id": "alt-https://www.investing.com/analysis/gold-faces-renewed-selling-pressure-as-us-job-openings-beat-forecasts-200692658",
@@ -636,68 +461,48 @@
    "saat": "",
    "tarih_iso": "",
    "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
-   "id": "alt-https://www.dunya.com/finans/altin/altinin-kilogram-fiyati-gun-sonunda-dustu-haberi-849658",
-   "baslik": "Altının kilogram fiyatı gün sonunda düştü",
+   "id": "alt-https://www.dunya.com/ekonomi/alman-bankasi-2027nin-yol-haritasini-acikladi-iste-altin-dolar-petrol-ve-faiz-tahminleri-haberi-849722",
+   "baslik": "Alman bankası 2027'nin yol haritasını açıkladı! İşte altın, dolar, petrol ve faiz tahminleri...",
    "kaynak": "Dünya",
-   "link": "https://www.dunya.com/finans/altin/altinin-kilogram-fiyati-gun-sonunda-dustu-haberi-849658",
-   "saat": "16:39",
-   "tarih_iso": "2026-12-02T16:39:00+03:00",
+   "link": "https://www.dunya.com/ekonomi/alman-bankasi-2027nin-yol-haritasini-acikladi-iste-altin-dolar-petrol-ve-faiz-tahminleri-haberi-849722",
+   "saat": "08:10",
+   "tarih_iso": "2026-12-03T08:10:00+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
-   "id": "alt-https://www.mining.com/endeavour-hits-gold-jackpot-at-senegals-biggest-mine/",
-   "baslik": "Endeavour hits gold jackpot at Senegal’s biggest mine",
-   "kaynak": "Mining.com",
-   "link": "https://www.mining.com/endeavour-hits-gold-jackpot-at-senegals-biggest-mine/",
-   "saat": "15:57",
-   "tarih_iso": "2026-12-02T15:57:00+03:00",
+   "id": "alt-https://tr.investing.com/news/stock-market-news/northern-star-gold-fieldsin-revize-teklifi-sonras-neredeyse-uc-haftann-zirvesine-ulast-4180766",
+   "baslik": "Northern Star, revize Gold Fields teklifi sonrası neredeyse üç haftanın zirvesine ulaştı",
+   "kaynak": "Investing TR",
+   "link": "https://tr.investing.com/news/stock-market-news/northern-star-gold-fieldsin-revize-teklifi-sonras-neredeyse-uc-haftann-zirvesine-ulast-4180766",
+   "saat": "08:02",
+   "tarih_iso": "2026-12-03T08:02:37+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
-   "id": "alt-https://www.cnnturk.com/ekonomi/altin-fiyatlari-2-aralik-anlik-gram-altin-ceyrek-altin-ne-kadar-son-dakika-kapalicarsi-altin-fiyatlarinda-son-durum-canli-altin-3500528",
-   "baslik": "ALTIN FİYATLARI 2 ARALIK ANLIK | Gram altın, çeyrek altın ne kadar? Son dakika Kapalıçarşı altın fiyatlarında son durum! Canlı altın fiyatları ve güncel alış-satış rakamları…",
-   "kaynak": "CNN Türk Ekonomi",
-   "link": "https://www.cnnturk.com/ekonomi/altin-fiyatlari-2-aralik-anlik-gram-altin-ceyrek-altin-ne-kadar-son-dakika-kapalicarsi-altin-fiyatlarinda-son-durum-canli-altin-3500528",
-   "saat": "14:33",
-   "tarih_iso": "2026-12-02T14:33:47+03:00",
+   "id": "alt-https://www.dunya.com/finans/altin/altin-madenciliginde-maliyet-rekoru-ons-basina-1930-dolar-haberi-849712",
+   "baslik": "Altın madenciliğinde maliyet rekoru: Ons başına 1.930 dolar",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/finans/altin/altin-madenciliginde-maliyet-rekoru-ons-basina-1930-dolar-haberi-849712",
+   "saat": "07:36",
+   "tarih_iso": "2026-12-03T07:36:00+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   },
   {
-   "id": "alt-https://www.haberturk.com/ekonomi/foto/warren-buffett-tan-hayat-ve-yatirim-uzerine-15-altin-ogut-3931741",
-   "baslik": "Warren Buffett'tan hayat ve yatırım üzerine 15 altın öğüt",
-   "kaynak": "Habertürk Ekonomi",
-   "link": "https://www.haberturk.com/ekonomi/foto/warren-buffett-tan-hayat-ve-yatirim-uzerine-15-altin-ogut-3931741",
-   "saat": "11:32",
-   "tarih_iso": "2026-12-02T11:32:01+03:00",
+   "id": "alt-https://www.dunya.com/foto-galeri/ekonomi/gram-altinda-iki-kritik-senaryo-gozler-fedin-kararinda-galeri-849700",
+   "baslik": "Gram altında iki kritik senaryo, gözler Fed'in kararında",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/foto-galeri/ekonomi/gram-altinda-iki-kritik-senaryo-gozler-fedin-kararinda-galeri-849700",
+   "saat": "06:02",
+   "tarih_iso": "2026-12-03T06:02:00+03:00",
    "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "alt-https://www.bloomberght.com/altinda-abd-verileri-oncesi-yatay-seyir-3796298",
-   "baslik": "Altında ABD verileri sonrası dalgalı seyir",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/altinda-abd-verileri-oncesi-yatay-seyir-3796298",
-   "saat": "10:31",
-   "tarih_iso": "2026-12-02T10:31:40+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
-  },
-  {
-   "id": "alt-https://www.bloomberght.com/altin-fiyatlari-2-aralik-2026-carsamba-gram-altin-ne-kadar-oldu-ceyrek-altin-kac-tlden-satiliyor-pkh1-3796291",
-   "baslik": "Altın fiyatları: 2 Aralık 2026 Çarşamba gram altın ne kadar oldu? Çeyrek altın kaç TL'den satılıyor?",
-   "kaynak": "Bloomberg HT",
-   "link": "https://www.bloomberght.com/altin-fiyatlari-2-aralik-2026-carsamba-gram-altin-ne-kadar-oldu-ceyrek-altin-kac-tlden-satiliyor-pkh1-3796291",
-   "saat": "10:00",
-   "tarih_iso": "2026-12-02T10:00:02+03:00",
-   "kodlar": [],
-   "eklenme": "2026-12-02T16:58:58.573297+03:00"
+   "eklenme": "2026-12-03T09:05:29.774216+03:00"
   }
  ],
- "guncelleme": "2026-12-03T08:34:29.838865+03:00"
+ "guncelleme": "2026-12-03T09:05:29.774216+03:00"
 }
