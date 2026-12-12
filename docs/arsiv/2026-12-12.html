@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borsa Günlüğü — 12 Aralık 2026, Cumartesi</title>
+<meta name="description" content="BIST şirket haberleri, KAP bildirimleri, altın ve BES fon takibi — günde iki kez otomatik güncellenir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EFF2F6; --card:#FFFFFF; --ink:#17233A; --muted:#5B6778;
+  --navy:#1F3A6E; --gold:#9C7A1D; --up:#0B8457; --down:#C13A3A;
+  --line:#D9DFE8; --chip:#EAEEF4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);
+  font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--navy);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+
+/* masthead */
+header{background:var(--navy);color:#F4F7FC;padding:22px 0 18px}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(28px,5vw,44px);
+  letter-spacing:-.02em;line-height:1}
+.mast small{display:block;margin-top:6px;color:#B9C6DE;font-size:13px}
+.stamp{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;
+  text-transform:uppercase;border:1.5px solid #C8A94B;color:#E7CE85;
+  padding:6px 12px;border-radius:3px;transform:rotate(-2deg)}
+
+/* piyasa bandı */
+.band{background:#14264A;border-top:1px solid #2C4472;overflow-x:auto;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none}
+.band::-webkit-scrollbar{display:none}
+.band-ic{display:flex;gap:0;min-width:max-content;padding:0 16px}
+.tick{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#DCE5F4;
+  padding:10px 18px;border-right:1px solid #2C4472;white-space:nowrap}
+.tick b{font-weight:600;color:#8FA5CC;margin-right:8px}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--muted)}
+.band .up{color:#4FD79F} .band .down{color:#F08A8A}
+
+/* düzen */
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;padding:24px 0 8px}
+@media(max-width:840px){main{grid-template-columns:1fr}}
+section,.kart{background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:18px;margin-bottom:20px}
+h2{font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;letter-spacing:.01em;
+  padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px;
+  display:flex;align-items:center;gap:8px}
+h2 .say{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;
+  color:var(--muted);margin-left:auto}
+
+/* haber listeleri */
+.ml{list-style:none}
+.ml li{padding:10px 0;border-bottom:1px dashed var(--line)}
+.ml li:last-child{border-bottom:none}
+.ml .b{font-weight:600;font-size:14.5px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px;align-items:center}
+.meta .kay{font-size:12px;color:var(--muted)}
+.chip{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;
+  background:var(--chip);color:var(--navy);padding:2px 7px;border-radius:3px}
+.chip.kat{background:#F3EDDC;color:var(--gold)}
+
+/* özet */
+.ozet{border-left:4px solid var(--gold)}
+.ozet p{font-size:15px}
+
+/* tablolar */
+table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{padding:6px 4px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:500;
+  color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+td.num,th.num{text-align:right;font-family:'IBM Plex Mono',monospace}
+tr:last-child td{border-bottom:none}
+.altlik{font-size:11.5px;color:var(--muted);margin-top:10px}
+
+/* altın kartı */
+.buyuk{font-family:'IBM Plex Mono',monospace;font-size:26px;font-weight:600}
+.buyuk small{font-size:13px;color:var(--muted);font-weight:400}
+.gridd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.gridd div{background:var(--chip);border-radius:6px;padding:8px;text-align:center}
+.gridd b{display:block;font-family:'IBM Plex Mono',monospace;font-size:14px}
+.gridd span{font-size:11px;color:var(--muted)}
+.yorum{margin-top:12px;font-size:13.5px;color:#33415C;border-top:1px dashed var(--line);padding-top:10px}
+
+/* yabancı basın & altın haberleri — görsel ayrım */
+.yabanci{border-left:4px solid var(--navy)}
+.yabanci h2::before{content:"◷ ";color:var(--navy);font-weight:400}
+.altin-h{border-left:4px solid var(--gold)}
+.altin-h h2::before{content:"◆ ";color:var(--gold);font-weight:400}
+
+.ornek-serit{background:#8A1C1C;color:#fff;text-align:center;padding:8px 12px;
+  font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.08em;
+  text-transform:uppercase;font-weight:600}
+footer{padding:16px 0 40px;color:var(--muted);font-size:12.5px;line-height:1.7}
+.bos{color:var(--muted);font-size:13.5px;padding:6px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<div><h1>Borsa Günlüğü</h1>
+<small>12 Aralık 2026, Cumartesi · Son güncelleme 11:17 (TSİ) · Haberler gün boyu birikir, her sabah sıfırlanır</small></div>
+<div class="stamp">Sabah Baskısı</div>
+</div></header><div class="band"><div class="wrap band-ic"><div class="tick"><b>BIST 100</b>10.776,00 <span class="down">-0,59%</span></div><div class="tick"><b>BIST 30</b>13.591,10 <span class="down">-0,45%</span></div><div class="tick"><b>GRAM ALTIN</b>6.160,63 ₺ <span class="up">+0,30%</span></div><div class="tick"><b>USD/TRY</b>51,1839</div><div class="tick"><b>ONS</b>3.743,70 $</div></div></div><div class="wrap"><main><div><section><h2>KAP Bildirimleri <span class="say">0</span></h2><p class="bos">Bu pencerede BIST 100 şirketlerinden ilgili bildirim bulunamadı (veya KAP kaynağına ulaşılamadı).</p></section><section><h2>Şirket Haberleri <span class="say">0</span></h2><p class="bos">Kaynaklarda BIST 100 şirketleriyle eşleşen yeni haber yok.</p></section><section><h2>Makro &amp; Piyasa <span class="say">8</span></h2><ul class="ml"><li><a class="b" href="https://www.cnnturk.com/ekonomi/fedden-10-milyar-dolarlik-rezerv-hamlesi-piyasalarda-likidite-adimi-3505948" target="_blank" rel="noopener">Fed&#x27;den 10 milyar dolarlık rezerv hamlesi! Piyasalarda likidite adımı</a><div class="meta"><span class="kay">CNN Türk Ekonomi</span><span class="kay">13:20</span></div></li><li><a class="b" href="https://www.bloomberght.com/abd-de-gecici-butce-tasarisi-senatodan-gecti-3797531" target="_blank" rel="noopener">ABD&#x27;de geçici bütçe tasarısı Senatodan geçti</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">10:41</span></div></li><li><a class="b" href="https://www.bloomberght.com/new-york-fed-rezerv-alimlarina-yeniden-basliyor-3797527" target="_blank" rel="noopener">New York Fed rezerv alımlarına yeniden başlıyor</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">10:00</span></div></li><li><a class="b" href="https://www.dunya.com/finans/haberler/abd-borsalarinda-karisik-kapanis-teknoloji-hisseleri-toparlandi-fed-endisesi-dinmedi-haberi-850747" target="_blank" rel="noopener">ABD borsalarında karışık kapanış: Teknoloji hisseleri toparlandı, Fed endişesi dinmedi</a><div class="meta"><span class="kay">Dünya</span><span class="kay">09:54</span></div></li><li><a class="b" href="https://www.aa.com.tr/tr/ekonomi/abd-senatosu-hukumetin-kapanmasini-onlemeye-yonelik-gecici-butce-tasarisini-onayladi/4156440" target="_blank" rel="noopener">ABD Senatosu, hükümetin kapanmasını önlemeye yönelik geçici bütçe tasarısını onayladı</a><div class="meta"><span class="kay">AA Ekonomi</span><span class="kay">06:23</span></div></li><li><a class="b" href="https://www.aa.com.tr/tr/ekonomi/new-york-fed-rezerv-yonetimi-alimlarina-yeniden-baslayacak/4156405" target="_blank" rel="noopener">New York Fed, rezerv yönetimi alımlarına yeniden başlayacak</a><div class="meta"><span class="kay">AA Ekonomi</span><span class="kay">01:12</span></div></li><li><a class="b" href="https://www.bloomberght.com/japonya-savunmaya-5-yilda-411-milyar-dolar-harcayacak-3797522" target="_blank" rel="noopener">Japonya savunmaya 5 yılda 411 milyar dolar harcayacak</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">dün 23:18</span></div></li><li><a class="b" href="https://www.bloomberght.com/fedbarkin-sirketler-artan-maliyetleri-fiyatlara-yansitmakta-kararli-3797514" target="_blank" rel="noopener">Fed/Barkin: Şirketler artan maliyetleri fiyatlara yansıtmakta kararlı</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">dün 21:51</span></div></li></ul></section><section class="yabanci"><h2>Yabancı Basın <span class="say">19</span></h2><ul class="ml"><li><a class="b" href="https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341" target="_blank" rel="noopener">Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">10:06</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html" target="_blank" rel="noopener">Europe is betting on homegrown energy startups to power its AI ambitions</a><div class="meta"><span class="kay">CNBC</span><span class="kay">09:00</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/can-eurozone-equities-regain-their-edge-over-uk-and-swiss-markets-5083253" target="_blank" rel="noopener">Can Eurozone equities regain their edge over UK and Swiss markets?</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">07:57</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213" target="_blank" rel="noopener">Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">07:06</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158" target="_blank" rel="noopener">Investing.com’s stocks to watch in the week ahead: December 14–18, 2026</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">06:04</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories" target="_blank" rel="noopener">19 stocks that were up at least 5% as the S&amp;P 500 sank this week</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">01:33</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories" target="_blank" rel="noopener">Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">01:27</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories" target="_blank" rel="noopener">Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">01:23</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories" target="_blank" rel="noopener">The 5 most-traded S&amp;P 500 stocks during overnight hours since 23/5 trading began</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">01:08</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories" target="_blank" rel="noopener">The 10-year Treasury yield is falling fast in December as investors flip between relief and fear</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">00:41</span></div></li><li><a class="b" href="https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1" target="_blank" rel="noopener">Cyber security stocks soar as AI fears mount</a><div class="meta"><span class="kay">FT</span><span class="kay">00:00</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html" target="_blank" rel="noopener">Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey</a><div class="meta"><span class="kay">CNBC</span><span class="kay">dün 23:37</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html" target="_blank" rel="noopener">U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue</a><div class="meta"><span class="kay">CNBC</span><span class="kay">dün 23:23</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html" target="_blank" rel="noopener">Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation</a><div class="meta"><span class="kay">CNBC</span><span class="kay">dün 22:58</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html" target="_blank" rel="noopener">Fed&#x27;s Goolsbee worries that inflation is &#x27;getting worse&#x27;; Waller presses case for more hikes</a><div class="meta"><span class="kay">CNBC</span><span class="kay">dün 22:52</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html" target="_blank" rel="noopener">U.S. hemp THC restrictions take effect after shoppers rush to stock up</a><div class="meta"><span class="kay">CNBC</span><span class="kay">dün 22:25</span></div></li><li><a class="b" href="https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html" target="_blank" rel="noopener">Meta soars in a tough week for the market. What&#x27;s going right there</a><div class="meta"><span class="kay">CNBC</span><span class="kay">dün 22:23</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html" target="_blank" rel="noopener">Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?</a><div class="meta"><span class="kay">CNBC</span><span class="kay">dün 22:21</span></div></li><li><a class="b" href="https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1" target="_blank" rel="noopener">Bessent’s market interventions fade as investors bet against ‘the house’</a><div class="meta"><span class="kay">FT</span><span class="kay">dün 21:20</span></div></li></ul></section><section class="altin-h"><h2>Altın Haberleri <span class="say">9</span></h2><ul class="ml"><li><a class="b" href="https://www.investing.com/analysis/golds-resilience-against-a-hawkish-fed-suggests-selling-pressure-is-exhausted-200693423" target="_blank" rel="noopener">Gold’s Resilience Against a Hawkish Fed Suggests Selling Pressure Is Exhausted</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.investing.com/analysis/golds-nearterm-outlook-hinges-on-the-senates-efforts-to-avert-a-shutdown-200693413" target="_blank" rel="noopener">Gold’s Near-Term Outlook Hinges on the Senate’s Efforts to Avert a Shutdown</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.investing.com/analysis/gold-vs-silver-is-the-historic-correlation-about-to-break-200693390" target="_blank" rel="noopener">Gold Vs. Silver: Is the Historic Correlation About to Break?</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.investing.com/analysis/gold-bounces-off-demand-real-recovery-or-pause-ahead-200693373" target="_blank" rel="noopener">Gold Bounces Off Demand: Real Recovery or Pause Ahead?</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.investing.com/analysis/gold-persisting-us-inflation-and-anticipated-rate-hikes-may-trigger-selling-200693367" target="_blank" rel="noopener">Gold: Persisting US Inflation and Anticipated Rate Hikes May Trigger Selling</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.dunya.com/foto-galeri/ekonomi/altinda-once-dusus-sonra-yukselis-senaryosu-iste-2027-tahminleri-galeri-850743" target="_blank" rel="noopener">Altında önce düşüş, sonra yükseliş senaryosu: İşte 2027 tahminleri</a><div class="meta"><span class="kay">Dünya</span><span class="kay">08:52</span></div></li><li><a class="b" href="https://www.mining.com/iamgold-nearly-doubles-cote-gold-reserves/" target="_blank" rel="noopener">Iamgold nearly doubles Côté gold reserves</a><div class="meta"><span class="kay">Mining.com</span><span class="kay">dün 22:38</span></div></li><li><a class="b" href="https://www.cnnturk.com/video/ekonomi/bakan-simsekten-cari-denge-yorumu-dis-dengeden-elde-edilen-kazanimlar-kalici-olacak-3505780" target="_blank" rel="noopener">Bakan Şimşek&#x27;ten cari denge yorumu: &quot;Dış dengeden elde edilen kazanımlar kalıcı olacak&quot;</a><div class="meta"><span class="kay">CNN Türk Ekonomi</span><span class="kay">dün 22:33</span></div></li><li><a class="b" href="https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/" target="_blank" rel="noopener">Texas taps rainy-day fund for $500M gold buy</a><div class="meta"><span class="kay">Mining.com</span><span class="kay">dün 22:22</span></div></li></ul></section></div><aside><div class="kart"><h2>BIST 100 — Günün Uçları</h2>
+<table><thead><tr><th>Yükselen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">SELEC</span></td><td class="num">92,80</td><td class="num up">+9,95%</td></tr><tr><td><span class="chip">TOASO</span></td><td class="num">276,00</td><td class="num up">+8,13%</td></tr><tr><td><span class="chip">BRYAT</span></td><td class="num">1.197,00</td><td class="num up">+7,55%</td></tr><tr><td><span class="chip">AEFES</span></td><td class="num">15,53</td><td class="num up">+4,86%</td></tr><tr><td><span class="chip">ECZYT</span></td><td class="num">143,50</td><td class="num up">+3,99%</td></tr></tbody></table>
+<table style="margin-top:12px"><thead><tr><th>Düşen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">BUCIM</span></td><td class="num">1,60</td><td class="num down">-18,16%</td></tr><tr><td><span class="chip">MAVI</span></td><td class="num">27,74</td><td class="num down">-8,15%</td></tr><tr><td><span class="chip">FENER</span></td><td class="num">1,68</td><td class="num down">-3,45%</td></tr><tr><td><span class="chip">CWENE</span></td><td class="num">17,10</td><td class="num down">-2,95%</td></tr><tr><td><span class="chip">KONTR</span></td><td class="num">1,68</td><td class="num down">-2,89%</td></tr></tbody></table></div><div class="kart"><h2>BIST 30 — Günün Uçları</h2>
+<table><thead><tr><th>Yükselen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">TOASO</span></td><td class="num">276,00</td><td class="num up">+8,13%</td></tr><tr><td><span class="chip">TCELL</span></td><td class="num">78,90</td><td class="num up">+3,54%</td></tr><tr><td><span class="chip">TTKOM</span></td><td class="num">41,80</td><td class="num up">+2,35%</td></tr><tr><td><span class="chip">PGSUS</span></td><td class="num">149,40</td><td class="num up">+2,19%</td></tr><tr><td><span class="chip">MGROS</span></td><td class="num">402,25</td><td class="num up">+1,96%</td></tr></tbody></table>
+<table style="margin-top:12px"><thead><tr><th>Düşen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">KONTR</span></td><td class="num">1,68</td><td class="num down">-2,89%</td></tr><tr><td><span class="chip">ASTOR</span></td><td class="num">157,70</td><td class="num down">-2,29%</td></tr><tr><td><span class="chip">TUPRS</span></td><td class="num">332,25</td><td class="num down">-1,77%</td></tr><tr><td><span class="chip">FROTO</span></td><td class="num">62,50</td><td class="num down">-1,26%</td></tr><tr><td><span class="chip">BIMAS</span></td><td class="num">376,00</td><td class="num down">-0,33%</td></tr></tbody></table></div><div class="kart"><h2>Altın</h2><div class="buyuk">6.160,63 ₺ <small>/ gram</small></div><div class="gridd"><div><b class="up">+0,30%</b><span>1 gün</span></div><div><b class="down">-0,66%</b><span>1 hafta</span></div><div><b class="down">-4,60%</b><span>1 ay</span></div></div><p class="altlik">Ons: 3.743,70 $ · USD/TRY: 51,1839 · gram = ons ÷ 31,10 × kur</p></div><div class="kart"><h2>BES Fonlarım</h2><table><thead><tr><th>Fon</th><th class="num">Fiyat</th><th class="num">1G</th><th class="num">1A</th></tr></thead><tbody><tr><td><span class="chip">GEL</span></td><td class="num">—</td><td class="num flat">—</td><td class="num flat">—</td></tr><tr><td><span class="chip">GHA</span></td><td class="num">—</td><td class="num flat">—</td><td class="num flat">—</td></tr></tbody></table><p class="altlik">GEL: Veri alınamadı · GHA: Veri alınamadı</p></div></aside></main><footer>
+Kaynaklar: KAP, TEFAS, Yahoo Finance ve RSS haber akışları. Bu sayfa otomatik derlenir;
+veriler gecikmeli veya eksik olabilir. İçerik bilgilendirme amaçlıdır, <b>yatırım tavsiyesi değildir</b>.
+<br>Borsa Günlüğü · GitHub Actions ile gün boyu güncellenir. · <a href="./"><b>Geçmiş bültenler →</b></a>
+</footer></div></body></html>
