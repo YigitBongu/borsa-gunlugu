@@ -2,6 +2,32 @@
  "tarih": "2026-12-17",
  "kap": [
   {
+   "id": "kap-my-AKSEN-202612171457",
+   "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
+   "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
+   "kodlar": [
+    "AKSEN"
+   ],
+   "kategori": "Bildirim",
+   "saat": "14:57",
+   "tarih_iso": "2026-12-17T14:57:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
+  {
+   "id": "kap-my-BIENY-202612171437",
+   "baslik": "BİEN YAPI ÜRÜNLERİ SANAYİ TURİZM VE TİCARET A.Ş. — Yeni İş İlişkisi",
+   "sirket": "BİEN YAPI ÜRÜNLERİ SANAYİ TURİZM VE TİCARET A.Ş.",
+   "kodlar": [
+    "BIENY"
+   ],
+   "kategori": "Bildirim",
+   "saat": "14:37",
+   "tarih_iso": "2026-12-17T14:37:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
+  {
    "id": "kap-my-CWENE-202612171412",
    "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
    "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
@@ -42,6 +68,18 @@
   }
  ],
  "sirket": [
+  {
+   "id": "rss-https://www.dunya.com/gundem/son-dakika-imamoglunun-diploma-sorusturmasinda-yeni-adim-19-soru-belcikaya-ulasti-haberi-851370",
+   "baslik": "Son dakika: İmamoğlu'nun diploma soruşturmasında yeni adım, 19 soru Belçika'ya ulaştı",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/son-dakika-imamoglunun-diploma-sorusturmasinda-yeni-adim-19-soru-belcikaya-ulasti-haberi-851370",
+   "saat": "15:04",
+   "tarih_iso": "2026-12-17T15:04:00+03:00",
+   "kodlar": [
+    "MAVI"
+   ],
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
   {
    "id": "rss-https://www.dunya.com/ekonomi/avrupa-parlamentosundan-made-in-europe-karari-turkiye-kapsam-disinda-kaldi-haberi-851361",
    "baslik": "Avrupa Parlamentosu'ndan 'Made in Europe' kararı: Türkiye kapsam dışında kaldı",
@@ -92,6 +130,36 @@
   }
  ],
  "makro": [
+  {
+   "id": "rss-https://www.dunya.com/ekonomi/ingiltere-merkez-bankasinda-kritik-oylama-faiz-karari-kil-payi-cikti-haberi-851371",
+   "baslik": "İngiltere Merkez Bankası'nda kritik oylama: Faiz kararı kıl payı çıktı",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/ingiltere-merkez-bankasinda-kritik-oylama-faiz-karari-kil-payi-cikti-haberi-851371",
+   "saat": "15:13",
+   "tarih_iso": "2026-12-17T15:13:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
+  {
+   "id": "rss-https://www.aa.com.tr/tr/ekonomi/ingiltere-merkez-bankasi-politika-faizini-yuzde-4te-sabit-birakti/4162698",
+   "baslik": "İngiltere Merkez Bankası, politika faizini yüzde 4'te sabit bıraktı",
+   "kaynak": "AA Ekonomi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ingiltere-merkez-bankasi-politika-faizini-yuzde-4te-sabit-birakti/4162698",
+   "saat": "15:03",
+   "tarih_iso": "2026-12-17T15:03:18+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
+  {
+   "id": "rss-https://www.bloomberght.com/ingiltere-merkez-bankasi-ndan-surpriz-faiz-karari-3798044",
+   "baslik": "İngiltere Merkez Bankası'ndan sürpriz faiz kararı",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/ingiltere-merkez-bankasi-ndan-surpriz-faiz-karari-3798044",
+   "saat": "14:56",
+   "tarih_iso": "2026-12-17T14:56:42+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
   {
    "id": "rss-https://www.bloomberght.com/tcmb-rezervlerinde-toparlanma-3798043",
    "baslik": "TCMB rezervlerinde toparlanma",
@@ -214,6 +282,66 @@
   }
  ],
  "yabanci": [
+  {
+   "id": "yab-https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+   "baslik": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+   "saat": "15:11",
+   "tarih_iso": "2026-12-17T15:11:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "baslik": "Bank of England holds interest rates at 4%, against expectations",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "saat": "15:09",
+   "tarih_iso": "2026-12-17T15:09:59+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
+  {
+   "id": "yab-https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+   "baslik": "Bank of England holds rates steady at 4%",
+   "kaynak": "FT",
+   "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+   "saat": "15:05",
+   "tarih_iso": "2026-12-17T15:05:21+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/uks-currys-sales-growth-moderates-on-shortage-of-gaming-consoles-5091824",
+   "baslik": "UK’s Currys shares tumble as gaming console shortage slows sales growth",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/uks-currys-sales-growth-moderates-on-shortage-of-gaming-consoles-5091824",
+   "saat": "15:01",
+   "tarih_iso": "2026-12-17T15:01:16+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/accenture-beats-quarterly-revenue-estimates-on-consulting-demand-5092275",
+   "baslik": "Accenture beats quarterly revenue estimates on consulting demand",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/accenture-beats-quarterly-revenue-estimates-on-consulting-demand-5092275",
+   "saat": "15:00",
+   "tarih_iso": "2026-12-17T15:00:40+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "baslik": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "saat": "15:00",
+   "tarih_iso": "2026-12-17T15:00:01+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-17T15:15:50.129962+03:00"
+  },
   {
    "id": "yab-https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
    "baslik": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
@@ -547,5 +675,5 @@
    "eklenme": "2026-12-17T14:54:37.176674+03:00"
   }
  ],
- "guncelleme": "2026-12-17T14:54:37.176674+03:00"
+ "guncelleme": "2026-12-17T15:15:50.129962+03:00"
 }
