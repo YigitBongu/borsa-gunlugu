@@ -2,6 +2,19 @@
  "tarih": "2026-12-21",
  "kap": [
   {
+   "id": "kap-my-TTKOM-202612211914",
+   "baslik": "TÜRK TELEKOMÜNİKASYON A.Ş. — Payların Geri Alınmasına İlişkin Bildirim",
+   "sirket": "TÜRK TELEKOMÜNİKASYON A.Ş.",
+   "kodlar": [
+    "TTKOM"
+   ],
+   "kategori": "Bildirim",
+   "saat": "19:14",
+   "tarih_iso": "2026-12-21T19:14:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
    "id": "kap-my-EUPWR-202612211635",
    "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
    "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
@@ -30,6 +43,42 @@
  ],
  "sirket": [
   {
+   "id": "rss-https://www.dunya.com/video-galeri/gundem/konyada-6-katli-bina-coktu-video-851785",
+   "baslik": "Konya'da 6 katlı bina çöktü",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/video-galeri/gundem/konyada-6-katli-bina-coktu-video-851785",
+   "saat": "00:18",
+   "tarih_iso": "2026-12-22T00:18:00+03:00",
+   "kodlar": [
+    "KONYA"
+   ],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "rss-https://www.dunya.com/sirketler/koctan-52-milyon-ogrenciye-mit-yapay-zeka-egitimi-haberi-851774",
+   "baslik": "Koç'tan 5,2 milyon öğrenciye MIT yapay zekâ eğitimi",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/koctan-52-milyon-ogrenciye-mit-yapay-zeka-egitimi-haberi-851774",
+   "saat": "00:00",
+   "tarih_iso": "2026-12-22T00:00:00+03:00",
+   "kodlar": [
+    "KCHOL"
+   ],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "rss-https://www.dunya.com/gundem/son-dakika-konyada-6-katli-bina-coktu-enkaz-altinda-kalanlar-var-haberi-851784",
+   "baslik": "Son dakika: Konya'da 6 katlı bina çöktü: Enkaz altında kalanlar var",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/gundem/son-dakika-konyada-6-katli-bina-coktu-enkaz-altinda-kalanlar-var-haberi-851784",
+   "saat": "23:59",
+   "tarih_iso": "2026-12-21T23:59:00+03:00",
+   "kodlar": [
+    "KONYA"
+   ],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
    "id": "rss-https://tr.investing.com/news/stock-market-news/bist-30dan-ckarlan-astor-10-dustu-analistler-154-potansiyel-goruyor-4201546",
    "baslik": "BIST 30’dan çıkarılan Astor %10 düştü: Analistler %154 potansiyel görüyor",
    "kaynak": "Investing TR",
@@ -55,6 +104,16 @@
   }
  ],
  "makro": [
+  {
+   "id": "rss-https://www.bloomberght.com/euro-bolgesi-nde-tuketici-guveni-beklentilerin-uzerinde-artti-3798430",
+   "baslik": "Euro Bölgesi'nde tüketici güveni beklentilerin üzerinde arttı",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/euro-bolgesi-nde-tuketici-guveni-beklentilerin-uzerinde-artti-3798430",
+   "saat": "20:37",
+   "tarih_iso": "2026-12-21T20:37:29+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
   {
    "id": "rss-https://www.dunya.com/sirketler/odas-bist-surdurulebilirlik-endeksine-girdi-haberi-851740",
    "baslik": "ODAŞ, BIST Sürdürülebilirlik Endeksi’ne girdi",
@@ -107,6 +166,106 @@
   }
  ],
  "yabanci": [
+  {
+   "id": "yab-https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "baslik": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "saat": "01:07",
+   "tarih_iso": "2026-12-22T01:07:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "yab-https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+   "baslik": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+   "saat": "00:47",
+   "tarih_iso": "2026-12-22T00:47:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/powerfleet-stock-drops-after-ceo-steve-towe-announces-departure-5098971",
+   "baslik": "Powerfleet stock drops after CEO Steve Towe announces departure",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/powerfleet-stock-drops-after-ceo-steve-towe-announces-departure-5098971",
+   "saat": "00:37",
+   "tarih_iso": "2026-12-22T00:37:54+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/klx-energy-services-stock-jumps-after-10m-share-buyback-approval-5098968",
+   "baslik": "KLX Energy Services stock jumps after $10M share buyback approval",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/klx-energy-services-stock-jumps-after-10m-share-buyback-approval-5098968",
+   "saat": "00:35",
+   "tarih_iso": "2026-12-22T00:35:24+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "yab-https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "baslik": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "saat": "00:32",
+   "tarih_iso": "2026-12-22T00:32:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "yab-https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "baslik": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "saat": "00:30",
+   "tarih_iso": "2026-12-22T00:30:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "baslik": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "saat": "00:13",
+   "tarih_iso": "2026-12-22T00:13:10+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "baslik": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "saat": "23:03",
+   "tarih_iso": "2026-12-21T23:03:45+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+   "baslik": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+   "saat": "22:52",
+   "tarih_iso": "2026-12-21T22:52:12+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "baslik": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "saat": "21:27",
+   "tarih_iso": "2026-12-21T21:27:13+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
   {
    "id": "yab-https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
    "baslik": "Jim Cramer's top 10 things to watch in the stock market Monday",
@@ -290,6 +449,46 @@
  ],
  "altin_haber": [
   {
+   "id": "alt-https://www.investing.com/analysis/golds-35-collapse-exposes-the-cost-of-rising-real-yields-200694036",
+   "baslik": "Gold’s 35% Collapse Exposes the Cost of Rising Real Yields",
+   "kaynak": "Investing Emtia",
+   "link": "https://www.investing.com/analysis/golds-35-collapse-exposes-the-cost-of-rising-real-yields-200694036",
+   "saat": "",
+   "tarih_iso": "",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "alt-https://www.investing.com/analysis/golds-apparent-strength-may-conceal-selling-pressure-ahead-of-inflation-data-200694007",
+   "baslik": "Gold’s Apparent Strength May Conceal Selling Pressure Ahead of Inflation Data",
+   "kaynak": "Investing Emtia",
+   "link": "https://www.investing.com/analysis/golds-apparent-strength-may-conceal-selling-pressure-ahead-of-inflation-data-200694007",
+   "saat": "",
+   "tarih_iso": "",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "alt-https://www.investing.com/analysis/why-do-those-who-sell-us-dollars-to-the-world-buy-gold-200694000",
+   "baslik": "Why Do Those Who Sell US Dollars to the World Buy Gold?",
+   "kaynak": "Investing Emtia",
+   "link": "https://www.investing.com/analysis/why-do-those-who-sell-us-dollars-to-the-world-buy-gold-200694000",
+   "saat": "",
+   "tarih_iso": "",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
+   "id": "alt-https://www.cnnturk.com/video/ekonomi/altin/altinda-firtina-oncesi-sessizlik-mi-3510266",
+   "baslik": "Altında fırtına öncesi sessizlik mi?",
+   "kaynak": "CNN Türk Ekonomi",
+   "link": "https://www.cnnturk.com/video/ekonomi/altin/altinda-firtina-oncesi-sessizlik-mi-3510266",
+   "saat": "23:43",
+   "tarih_iso": "2026-12-21T23:43:53+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-22T01:10:19.172695+03:00"
+  },
+  {
    "id": "alt-https://www.cnnturk.com/ekonomi/altin-haftaya-nasil-basladi-21-aralik-altin-fiyatlari-bugun-gram-ceyrek-cumhuriyet-ne-kadar-kapalicarsi-altin-fiyatlari-ne-durumda-3509925",
    "baslik": "21 ARALIK CANLI ALTIN FİYATLARI: Bugün Gram, Çeyrek, Cumhuriyet Ne Kadar? Kapalıçarşı Altın Fiyatları Ne Durumda?",
    "kaynak": "CNN Türk Ekonomi",
@@ -410,5 +609,5 @@
    "eklenme": "2026-12-21T16:31:03.142199+03:00"
   }
  ],
- "guncelleme": "2026-12-21T17:03:16.400345+03:00"
+ "guncelleme": "2026-12-22T01:10:19.172695+03:00"
 }
