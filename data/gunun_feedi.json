@@ -2,6 +2,19 @@
  "tarih": "2026-12-21",
  "kap": [
   {
+   "id": "kap-my-EUPWR-202612211635",
+   "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
+   "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
+   "kodlar": [
+    "EUPWR"
+   ],
+   "kategori": "Bildirim",
+   "saat": "16:35",
+   "tarih_iso": "2026-12-21T16:35:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-21T17:03:16.400345+03:00"
+  },
+  {
    "id": "kap-my-BAGFS-202612211559",
    "baslik": "BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş. — Genel Kurul İşlemlerine İlişkin Bildirim",
    "sirket": "BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş.",
@@ -94,6 +107,46 @@
   }
  ],
  "yabanci": [
+  {
+   "id": "yab-https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "baslik": "Jim Cramer's top 10 things to watch in the stock market Monday",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "saat": "16:53",
+   "tarih_iso": "2026-12-21T16:53:03+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-21T17:03:16.400345+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
+   "baslik": "U.S. stock futures tick higher as tech rebound boost hopes for year-end rally",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
+   "saat": "16:41",
+   "tarih_iso": "2026-12-21T16:41:30+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-21T17:03:16.400345+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/marvell-technology-mrvl-stock-near-and-mediumterm-technical-setup-93CH-5098297",
+   "baslik": "Marvell Technology: MRVL stock near and medium-term technical setup",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/marvell-technology-mrvl-stock-near-and-mediumterm-technical-setup-93CH-5098297",
+   "saat": "16:33",
+   "tarih_iso": "2026-12-21T16:33:14+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-21T17:03:16.400345+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/roblox-stock-rises-as-oppenheimer-flags-accelerating-engagement-raises-price-target-93CH-5098265",
+   "baslik": "Roblox stock rises as Oppenheimer flags accelerating engagement, raises price target",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/roblox-stock-rises-as-oppenheimer-flags-accelerating-engagement-raises-price-target-93CH-5098265",
+   "saat": "16:27",
+   "tarih_iso": "2026-12-21T16:27:14+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-21T17:03:16.400345+03:00"
+  },
   {
    "id": "yab-https://www.investing.com/news/stock-market-news/why-is-dollar-general-stock-gaining-today-93CH-5098261",
    "baslik": "Why is Dollar General stock gaining today?",
@@ -357,5 +410,5 @@
    "eklenme": "2026-12-21T16:31:03.142199+03:00"
   }
  ],
- "guncelleme": "2026-12-21T16:31:03.142199+03:00"
+ "guncelleme": "2026-12-21T17:03:16.400345+03:00"
 }
