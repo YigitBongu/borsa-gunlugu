@@ -2,6 +2,19 @@
  "tarih": "2026-12-23",
  "kap": [
   {
+   "id": "kap-my-MAVI-202612231533",
+   "baslik": "MAVİ GİYİM SANAYİ VE TİCARET A.Ş. — Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+   "sirket": "MAVİ GİYİM SANAYİ VE TİCARET A.Ş.",
+   "kodlar": [
+    "MAVI"
+   ],
+   "kategori": "Sermaye",
+   "saat": "15:33",
+   "tarih_iso": "2026-12-23T15:33:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-23T16:00:05.462509+03:00"
+  },
+  {
    "id": "kap-my-GESAN-202612231458",
    "baslik": "EUROPOWER ENERJİ VE OTOMASYON TEKNOLOJİLERİ SANAYİ TİCARET A.Ş. — Özel Durum Açıklaması",
    "sirket": "EUROPOWER ENERJİ VE OTOMASYON TEKNOLOJİLERİ SANAYİ TİCARET A.Ş.",
@@ -41,6 +54,18 @@
     "FENER"
    ],
    "eklenme": "2026-12-23T15:40:44.113057+03:00"
+  },
+  {
+   "id": "rss-https://www.dunya.com/spor/fenerbahce-baskan-vekili-baris-gokturk-gorevinden-istifa-etti-haberi-851986",
+   "baslik": "Fenerbahçe Başkan Vekili Barış Göktürk görevinden istifa etti",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/spor/fenerbahce-baskan-vekili-baris-gokturk-gorevinden-istifa-etti-haberi-851986",
+   "saat": "15:33",
+   "tarih_iso": "2026-12-23T15:33:00+03:00",
+   "kodlar": [
+    "FENER"
+   ],
+   "eklenme": "2026-12-23T16:00:05.462509+03:00"
   },
   {
    "id": "rss-https://www.bloomberght.com/koc-holding-koctastaki-payini-yuzde-100e-cikariyor-3798606",
@@ -115,6 +140,26 @@
    "eklenme": "2026-12-23T15:40:44.113057+03:00"
   },
   {
+   "id": "rss-https://tr.investing.com/news/stock-market-news/tsx-vadeli-islemleri-kritik-abd-enflasyon-verisi-oncesinde-yukseliyor-4203708",
+   "baslik": "TSX vadeli işlemleri kritik ABD enflasyon verisi öncesinde yükseliyor",
+   "kaynak": "Investing TR",
+   "link": "https://tr.investing.com/news/stock-market-news/tsx-vadeli-islemleri-kritik-abd-enflasyon-verisi-oncesinde-yukseliyor-4203708",
+   "saat": "15:42",
+   "tarih_iso": "2026-12-23T15:42:12+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-23T16:00:05.462509+03:00"
+  },
+  {
+   "id": "rss-https://www.dunya.com/ekonomi/qnb-turkiyenin-2027-beklentisi-enflasyon-yuzde-25-politika-faizi-yuzde-31-haberi-851987",
+   "baslik": "QNB Türkiye'nin 2027 beklentisi: Enflasyon yüzde 25, politika faizi yüzde 31",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/qnb-turkiyenin-2027-beklentisi-enflasyon-yuzde-25-politika-faizi-yuzde-31-haberi-851987",
+   "saat": "15:32",
+   "tarih_iso": "2026-12-23T15:32:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-23T16:00:05.462509+03:00"
+  },
+  {
    "id": "rss-https://www.dunya.com/gundem/cumhurbaskani-erdogan-savunma-sanayisinde-hedef-12-milyar-dolar-haberi-851982",
    "baslik": "Cumhurbaşkanı Erdoğan: Savunma sanayisinde hedef 12 milyar dolar",
    "kaynak": "Dünya",
@@ -175,6 +220,16 @@
    "eklenme": "2026-12-23T15:40:44.113057+03:00"
   },
   {
+   "id": "rss-https://www.aa.com.tr/tr/ekonomi/kuresel-veri-merkezi-sogutma-pazarinda-2033-buyume-ongorusu-37-62-milyar-dolar/4168141",
+   "baslik": "Küresel veri merkezi soğutma pazarında 2033 büyüme öngörüsü 37,62 milyar dolar",
+   "kaynak": "AA Ekonomi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-veri-merkezi-sogutma-pazarinda-2033-buyume-ongorusu-37-62-milyar-dolar/4168141",
+   "saat": "11:13",
+   "tarih_iso": "2026-12-23T11:13:02+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-23T16:00:05.462509+03:00"
+  },
+  {
    "id": "rss-https://www.aa.com.tr/tr/ekonomi/tcmb-aralik-ayi-hanehalki-beklenti-anketini-yayimladi/4168050",
    "baslik": "TCMB aralık ayı Hanehalkı Beklenti Anketi'ni yayımladı",
    "kaynak": "AA Ekonomi",
@@ -227,6 +282,16 @@
  ],
  "yabanci": [
   {
+   "id": "yab-https://www.investing.com/news/stock-market-news/tsx-futures-edge-higher-ahead-of-key-us-inflation-data-5102279",
+   "baslik": "TSX futures edge higher ahead of key U.S. inflation data",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/tsx-futures-edge-higher-ahead-of-key-us-inflation-data-5102279",
+   "saat": "15:42",
+   "tarih_iso": "2026-12-23T15:42:12+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-23T16:00:05.462509+03:00"
+  },
+  {
    "id": "yab-https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
    "baslik": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
    "kaynak": "MarketWatch",
@@ -245,6 +310,36 @@
    "tarih_iso": "2026-12-23T15:31:00+03:00",
    "kodlar": [],
    "eklenme": "2026-12-23T15:40:44.113057+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-mp-materials-stock-rallying-today-93CH-5102256",
+   "baslik": "Why is MP Materials stock rallying today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-mp-materials-stock-rallying-today-93CH-5102256",
+   "saat": "15:29",
+   "tarih_iso": "2026-12-23T15:29:22+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-23T16:00:05.462509+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-energy-fuels-stock-rallying-today-93CH-5102255",
+   "baslik": "Why is Energy Fuels stock rallying today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-energy-fuels-stock-rallying-today-93CH-5102255",
+   "saat": "15:28",
+   "tarih_iso": "2026-12-23T15:28:34+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-23T16:00:05.462509+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5102254",
+   "baslik": "Why is USA Rare Earth stock surging today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5102254",
+   "saat": "15:27",
+   "tarih_iso": "2026-12-23T15:27:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-23T16:00:05.462509+03:00"
   },
   {
    "id": "yab-https://www.investing.com/news/stock-market-news/bofas-top-picks-for-2027-have-growth-deal-firepower-and-a-dash-of-takeover-buzz-5102252",
@@ -549,5 +644,5 @@
    "eklenme": "2026-12-23T15:40:44.113057+03:00"
   }
  ],
- "guncelleme": "2026-12-23T15:40:44.113057+03:00"
+ "guncelleme": "2026-12-23T16:00:05.462509+03:00"
 }
