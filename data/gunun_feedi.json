@@ -2,6 +2,19 @@
  "tarih": "2026-12-24",
  "kap": [
   {
+   "id": "kap-my-ALBRK-202612241550",
+   "baslik": "ALBARAKA TÜRK KATILIM BANKASI A.Ş. — Kredi Derecelendirmesi",
+   "sirket": "ALBARAKA TÜRK KATILIM BANKASI A.Ş.",
+   "kodlar": [
+    "ALBRK"
+   ],
+   "kategori": "Borçlanma",
+   "saat": "15:50",
+   "tarih_iso": "2026-12-24T15:50:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-24T16:07:51.878478+03:00"
+  },
+  {
    "id": "kap-my-TABGD-202612241512",
    "baslik": "KAMUYU AYDINLATMA PLATFORMU — Pay Alım Satım Bildirimi",
    "sirket": "KAMUYU AYDINLATMA PLATFORMU",
@@ -233,6 +246,26 @@
  ],
  "yabanci": [
   {
+   "id": "yab-https://www.investing.com/news/stock-market-news/british-stocks-rise-in-christmas-eve-halfday-trade-in-6th-session-of-gains-5103678",
+   "baslik": "British stocks lock in 6th session of gains on Christmas Eve",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/british-stocks-rise-in-christmas-eve-halfday-trade-in-6th-session-of-gains-5103678",
+   "saat": "15:51",
+   "tarih_iso": "2026-12-24T15:51:34+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-24T16:07:51.878478+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-009-5103822",
+   "baslik": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.09%",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-009-5103822",
+   "saat": "15:45",
+   "tarih_iso": "2026-12-24T15:45:04+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-24T16:07:51.878478+03:00"
+  },
+  {
    "id": "yab-https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
    "baslik": "US stock futures rise as US-China trade truce lifts sentiment",
    "kaynak": "Investing.com",
@@ -291,6 +324,16 @@
    "tarih_iso": "2026-12-24T15:00:00+03:00",
    "kodlar": [],
    "eklenme": "2026-12-24T15:47:17.466187+03:00"
+  },
+  {
+   "id": "yab-https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "baslik": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "kaynak": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "saat": "14:59",
+   "tarih_iso": "2026-12-24T14:59:46+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-24T16:07:51.878478+03:00"
   },
   {
    "id": "yab-https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
@@ -354,6 +397,16 @@
   }
  ],
  "altin_haber": [
+  {
+   "id": "alt-https://www.investing.com/analysis/3-gold-outlook-can-bullion-hold-3620-amid-rising-geopolitical-uncertainty-200694215",
+   "baslik": "Gold Outlook: Can Bullion Hold $3,620 Amid Rising Geopolitical Uncertainty?",
+   "kaynak": "Investing Emtia",
+   "link": "https://www.investing.com/analysis/3-gold-outlook-can-bullion-hold-3620-amid-rising-geopolitical-uncertainty-200694215",
+   "saat": "",
+   "tarih_iso": "",
+   "kodlar": [],
+   "eklenme": "2026-12-24T16:07:51.878478+03:00"
+  },
   {
    "id": "alt-https://www.investing.com/analysis/golds-festive-surge-a-glimmer-of-recovery-in-a-fragile-market-200694209",
    "baslik": "Gold’s Festive Surge: A Glimmer of Recovery in a Fragile Market",
@@ -465,5 +518,5 @@
    "eklenme": "2026-12-24T15:47:17.466187+03:00"
   }
  ],
- "guncelleme": "2026-12-24T15:47:17.466187+03:00"
+ "guncelleme": "2026-12-24T16:07:51.878478+03:00"
 }
