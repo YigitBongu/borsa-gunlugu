@@ -2,6 +2,45 @@
  "tarih": "2026-12-28",
  "kap": [
   {
+   "id": "kap-my-KAYSE-202612281752",
+   "baslik": "KAYSERİ ŞEKER FABRİKASI A.Ş. — Özel Durum Açıklaması",
+   "sirket": "KAYSERİ ŞEKER FABRİKASI A.Ş.",
+   "kodlar": [
+    "KAYSE"
+   ],
+   "kategori": "Bildirim",
+   "saat": "17:52",
+   "tarih_iso": "2026-12-28T17:52:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "kap-my-ECILC-202612281749",
+   "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
+   "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
+   "kodlar": [
+    "ECILC"
+   ],
+   "kategori": "Bildirim",
+   "saat": "17:49",
+   "tarih_iso": "2026-12-28T17:49:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "kap-my-EUPWR-202612281748",
+   "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
+   "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
+   "kodlar": [
+    "EUPWR"
+   ],
+   "kategori": "Bildirim",
+   "saat": "17:48",
+   "tarih_iso": "2026-12-28T17:48:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
    "id": "kap-my-SELEC-202612281721",
    "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
    "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
@@ -29,6 +68,18 @@
   }
  ],
  "sirket": [
+  {
+   "id": "rss-https://www.cnnturk.com/ekonomi/14-ilde-1-milyona-yakin-esnafa-destek-3514923",
+   "baslik": "14 ilde 1 milyona yakın esnafa destek",
+   "kaynak": "CNN Türk Ekonomi",
+   "link": "https://www.cnnturk.com/ekonomi/14-ilde-1-milyona-yakin-esnafa-destek-3514923",
+   "saat": "20:56",
+   "tarih_iso": "2026-12-28T20:56:29+03:00",
+   "kodlar": [
+    "GARAN"
+   ],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
   {
    "id": "rss-https://www.cnnturk.com/video/ekonomi/aselsan-ve-tusas-arasinda-549-milyon-dolarlik-anlasma-3514547",
    "baslik": "ASELSAN ve TUSAŞ arasında 549 milyon dolarlık anlaşma",
@@ -290,6 +341,106 @@
  ],
  "yabanci": [
   {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-new-fortress-energy-stock-surging-today-93CH-5104804",
+   "baslik": "Why is New Fortress Energy stock surging today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-new-fortress-energy-stock-surging-today-93CH-5104804",
+   "saat": "18:21",
+   "tarih_iso": "2026-12-28T18:21:17+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-lam-research-stock-climbing-today-93CH-5104803",
+   "baslik": "Why is Lam Research stock climbing today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-lam-research-stock-climbing-today-93CH-5104803",
+   "saat": "18:19",
+   "tarih_iso": "2026-12-28T18:19:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5104802",
+   "baslik": "Why is SK hynix stock sliding today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5104802",
+   "saat": "18:18",
+   "tarih_iso": "2026-12-28T18:18:54+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-photronics-stock-climbing-today-93CH-5104801",
+   "baslik": "Why is Photronics stock climbing today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-photronics-stock-climbing-today-93CH-5104801",
+   "saat": "18:18",
+   "tarih_iso": "2026-12-28T18:18:50+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-boot-barn-stock-rallying-today-93CH-5104800",
+   "baslik": "Why is Boot Barn stock rallying today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-boot-barn-stock-rallying-today-93CH-5104800",
+   "saat": "18:15",
+   "tarih_iso": "2026-12-28T18:15:44+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "yab-https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
+   "baslik": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
+   "saat": "18:15",
+   "tarih_iso": "2026-12-28T18:15:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-dollar-tree-stock-surging-today-93CH-5104796",
+   "baslik": "Why is Dollar Tree stock surging today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-dollar-tree-stock-surging-today-93CH-5104796",
+   "saat": "18:14",
+   "tarih_iso": "2026-12-28T18:14:10+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-kohls-stock-rallying-today-93CH-5104793",
+   "baslik": "Why is Kohl’s stock rallying today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-kohls-stock-rallying-today-93CH-5104793",
+   "saat": "18:12",
+   "tarih_iso": "2026-12-28T18:12:02+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-034-5104792",
+   "baslik": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.34%",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-034-5104792",
+   "saat": "18:10",
+   "tarih_iso": "2026-12-28T18:10:03+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
+   "id": "yab-https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+   "baslik": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+   "saat": "18:01",
+   "tarih_iso": "2026-12-28T18:01:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-28T18:26:46.465574+03:00"
+  },
+  {
    "id": "yab-https://www.investing.com/news/stock-market-news/why-is-dell-technologies-stock-sliding-today-93CH-5104751",
    "baslik": "Why is Dell Technologies stock sliding today?",
    "kaynak": "Investing.com",
@@ -482,5 +633,5 @@
    "eklenme": "2026-12-28T17:50:09.132765+03:00"
   }
  ],
- "guncelleme": "2026-12-28T17:50:09.132765+03:00"
+ "guncelleme": "2026-12-28T18:26:46.465574+03:00"
 }
