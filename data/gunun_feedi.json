@@ -2,6 +2,45 @@
  "tarih": "2026-12-29",
  "kap": [
   {
+   "id": "kap-my-PENTA-202612291656",
+   "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
+   "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
+   "kodlar": [
+    "PENTA"
+   ],
+   "kategori": "Bildirim",
+   "saat": "16:56",
+   "tarih_iso": "2026-12-29T16:56:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
+   "id": "kap-my-GUBRF-202612291654",
+   "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
+   "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
+   "kodlar": [
+    "GUBRF"
+   ],
+   "kategori": "Bildirim",
+   "saat": "16:54",
+   "tarih_iso": "2026-12-29T16:54:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
+   "id": "kap-my-GUBRF-202612291650",
+   "baslik": "GÜBRE FABRİKALARI T.A.Ş. — Özel Durum Açıklaması",
+   "sirket": "GÜBRE FABRİKALARI T.A.Ş.",
+   "kodlar": [
+    "GUBRF"
+   ],
+   "kategori": "Bildirim",
+   "saat": "16:50",
+   "tarih_iso": "2026-12-29T16:50:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
    "id": "kap-my-ODAS-202612291634",
    "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
    "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
@@ -69,6 +108,18 @@
  ],
  "sirket": [
   {
+   "id": "rss-https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-29-aralik-2026/4174733",
+   "baslik": "60 saniyede ekonomide bugün (29 Aralık 2026)",
+   "kaynak": "AA Ekonomi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-29-aralik-2026/4174733",
+   "saat": "16:15",
+   "tarih_iso": "2026-12-29T16:15:28+03:00",
+   "kodlar": [
+    "HALKB"
+   ],
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
    "id": "rss-https://www.haberturk.com/ekonomi/tasit-kredilerinde-guncelleme-cagrisi-garanti-bbva-tuketici-finansmani-direktoru-koray-oztopcu-otospor-da-anlatti-3938696",
    "baslik": "Taşıt kredilerinde güncelleme çağrısı",
    "kaynak": "Habertürk Ekonomi",
@@ -106,6 +157,16 @@
   }
  ],
  "makro": [
+  {
+   "id": "rss-https://www.cnnturk.com/ekonomi/aralik-ayi-enflasyon-beklentisi-aciklandi-ekonomistlerin-tahmini-yuzde-0-75-3516244",
+   "baslik": "Aralık ayı enflasyon beklentisi açıklandı! Ekonomistlerin tahmini yüzde 0,75",
+   "kaynak": "CNN Türk Ekonomi",
+   "link": "https://www.cnnturk.com/ekonomi/aralik-ayi-enflasyon-beklentisi-aciklandi-ekonomistlerin-tahmini-yuzde-0-75-3516244",
+   "saat": "20:06",
+   "tarih_iso": "2026-12-29T20:06:14+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
   {
    "id": "rss-https://www.dunya.com/ekonomi/memur-ve-emeklinin-gozu-4-ocakta-aralik-ayi-enflasyon-beklentisi-belli-oldu-haberi-852552",
    "baslik": "Memur ve emeklinin gözü 4 Ocak'ta! Aralık ayı enflasyon beklentisi belli oldu",
@@ -198,6 +259,86 @@
   }
  ],
  "yabanci": [
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/rigetti-stock-rises-after-108qubit-quantum-system-installed-in-india-5106116",
+   "baslik": "Rigetti stock rises after 108-qubit quantum system installed in India",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/rigetti-stock-rises-after-108qubit-quantum-system-installed-in-india-5106116",
+   "saat": "17:24",
+   "tarih_iso": "2026-12-29T17:24:27+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5105789",
+   "baslik": "European shares hover at 7-week highs amid  Cuba caution, Fed cues",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5105789",
+   "saat": "17:19",
+   "tarih_iso": "2026-12-29T17:19:44+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "baslik": "Our top 10 things to watch in the stock market Tuesday",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "saat": "17:16",
+   "tarih_iso": "2026-12-29T17:16:41+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-lifezone-metals-stock-surging-today-93CH-5106097",
+   "baslik": "Why is Lifezone Metals stock surging today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-lifezone-metals-stock-surging-today-93CH-5106097",
+   "saat": "17:10",
+   "tarih_iso": "2026-12-29T17:10:28+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-value-plays-and-profittaking-93CH-5106087",
+   "baslik": "Monday insider buys and sells: value plays and profit-taking",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-value-plays-and-profittaking-93CH-5106087",
+   "saat": "17:02",
+   "tarih_iso": "2026-12-29T17:02:10+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/lifezone-metals-stock-rises-on-831m-kabanga-nickel-stake-sale-5106075",
+   "baslik": "Lifezone Metals stock rises on $831M Kabanga Nickel stake sale",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/lifezone-metals-stock-rises-on-831m-kabanga-nickel-stake-sale-5106075",
+   "saat": "16:59",
+   "tarih_iso": "2026-12-29T16:59:15+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+   "baslik": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+   "saat": "16:54",
+   "tarih_iso": "2026-12-29T16:54:27+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/why-is-aveanna-healthcare-stock-rallying-today-93CH-5106072",
+   "baslik": "Why is Aveanna Healthcare stock rallying today?",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-aveanna-healthcare-stock-rallying-today-93CH-5106072",
+   "saat": "16:53",
+   "tarih_iso": "2026-12-29T16:53:24+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-29T17:27:05.435882+03:00"
+  },
   {
    "id": "yab-https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
    "baslik": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
@@ -481,5 +622,5 @@
    "eklenme": "2026-12-29T16:57:40.484761+03:00"
   }
  ],
- "guncelleme": "2026-12-29T16:57:40.484761+03:00"
+ "guncelleme": "2026-12-29T17:27:05.435882+03:00"
 }
