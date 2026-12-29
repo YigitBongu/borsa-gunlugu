@@ -2,6 +2,59 @@
  "tarih": "2026-12-29",
  "kap": [
   {
+   "id": "kap-my-PGSUS-202612291931",
+   "baslik": "PEGASUS HAVA TAŞIMACILIĞI A.Ş. — Payların Geri Alınmasına İlişkin Bildirim",
+   "sirket": "PEGASUS HAVA TAŞIMACILIĞI A.Ş.",
+   "kodlar": [
+    "PGSUS"
+   ],
+   "kategori": "Bildirim",
+   "saat": "19:31",
+   "tarih_iso": "2026-12-29T19:31:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "kap-my-ECILC-202612291840",
+   "baslik": "ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş. — Pay Alım Satım Bildirimi",
+   "sirket": "ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş.",
+   "kodlar": [
+    "ECILC",
+    "ECZYT"
+   ],
+   "kategori": "Bildirim",
+   "saat": "18:40",
+   "tarih_iso": "2026-12-29T18:40:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "kap-my-AHGAZ-202612291833",
+   "baslik": "AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş. — Payların Geri Alınmasına İlişkin Bildirim",
+   "sirket": "AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş.",
+   "kodlar": [
+    "AHGAZ"
+   ],
+   "kategori": "Bildirim",
+   "saat": "18:33",
+   "tarih_iso": "2026-12-29T18:33:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "kap-my-KMPUR-202612291831",
+   "baslik": "KİMTEKS POLİÜRETAN SANAYİ VE TİCARET A.Ş. — Kredi Derecelendirmesi",
+   "sirket": "KİMTEKS POLİÜRETAN SANAYİ VE TİCARET A.Ş.",
+   "kodlar": [
+    "KMPUR"
+   ],
+   "kategori": "Borçlanma",
+   "saat": "18:31",
+   "tarih_iso": "2026-12-29T18:31:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
    "id": "kap-my-PENTA-202612291656",
    "baslik": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI — Pay Bazında Devre Kesici Bildirimi",
    "sirket": "BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI",
@@ -108,6 +161,42 @@
  ],
  "sirket": [
   {
+   "id": "rss-https://www.dunya.com/sirketler/aksa-enerji-gabonda-elektrik-uretimine-basladi-haberi-852572",
+   "baslik": "Aksa Enerji Gabon'da elektrik üretimine başladı",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/sirketler/aksa-enerji-gabonda-elektrik-uretimine-basladi-haberi-852572",
+   "saat": "00:00",
+   "tarih_iso": "2026-12-30T00:00:00+03:00",
+   "kodlar": [
+    "AKSA"
+   ],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "rss-https://www.haberturk.com/ekonomi/9-yasinda-ciktigi-memleketine-global-sirket-ceo-su-olarak-cocuklara-el-uzatarak-dondu-3938706",
+   "baslik": "Şiir gibi memleketten çıkan başarı öyküsü",
+   "kaynak": "Habertürk Ekonomi",
+   "link": "https://www.haberturk.com/ekonomi/9-yasinda-ciktigi-memleketine-global-sirket-ceo-su-olarak-cocuklara-el-uzatarak-dondu-3938706",
+   "saat": "20:21",
+   "tarih_iso": "2026-12-29T20:21:28+03:00",
+   "kodlar": [
+    "YEOTK"
+   ],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "rss-https://www.aa.com.tr/tr/ekonomi/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek/4174968",
+   "baslik": "Bangladeş'in amiral gemisi ASELSAN'ın savaş sistemleriyle modernize edilecek",
+   "kaynak": "AA Ekonomi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek/4174968",
+   "saat": "20:08",
+   "tarih_iso": "2026-12-29T20:08:05+03:00",
+   "kodlar": [
+    "ASELS"
+   ],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
    "id": "rss-https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-29-aralik-2026/4174733",
    "baslik": "60 saniyede ekonomide bugün (29 Aralık 2026)",
    "kaynak": "AA Ekonomi",
@@ -157,6 +246,36 @@
   }
  ],
  "makro": [
+  {
+   "id": "rss-https://www.cnnturk.com/ekonomi/borsa-yilbasinda-acik-mi-1-ocakta-bistte-islem-yapilacak-mi-31-aralik-persembe-borsa-istanbul-yarim-gun-mu-tam-gun-mu-3516345",
+   "baslik": "Borsa yılbaşında açık mı? 1 Ocak'ta BIST'te işlem yapılacak mı? 31 Aralık Perşembe Borsa İstanbul yarım gün mü, tam gün mü?",
+   "kaynak": "CNN Türk Ekonomi",
+   "link": "https://www.cnnturk.com/ekonomi/borsa-yilbasinda-acik-mi-1-ocakta-bistte-islem-yapilacak-mi-31-aralik-persembe-borsa-istanbul-yarim-gun-mu-tam-gun-mu-3516345",
+   "saat": "00:46",
+   "tarih_iso": "2026-12-30T00:46:17+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "rss-https://tr.investing.com/news/stock-market-news/italya-fiyat-karteli-kuran-kablo-ureticilerine-218-milyon-euro-ceza-kesti-93CH-4206016",
+   "baslik": "İtalya, fiyat karteli kuran kablo üreticilerine 218 milyon euro ceza kesti",
+   "kaynak": "Investing TR",
+   "link": "https://tr.investing.com/news/stock-market-news/italya-fiyat-karteli-kuran-kablo-ureticilerine-218-milyon-euro-ceza-kesti-93CH-4206016",
+   "saat": "22:17",
+   "tarih_iso": "2026-12-29T22:17:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "rss-https://www.cnnturk.com/ekonomi/memur-zammi-2027-ocak-tahmini-5-aylik-enflasyon-farkina-gore-memur-maasi-yuzde-kac-artacak-en-dusuk-memur-maasi-kac-tl-olacak-3514202",
+   "baslik": "MEMUR ZAMMI 2027 OCAK TAHMİNİ! 5 Aylık Enflasyon Farkına Göre Memur Maaşı Yüzde Kaç Artacak? En Düşük Memur Maaşı Kaç TL Olacak?",
+   "kaynak": "CNN Türk Ekonomi",
+   "link": "https://www.cnnturk.com/ekonomi/memur-zammi-2027-ocak-tahmini-5-aylik-enflasyon-farkina-gore-memur-maasi-yuzde-kac-artacak-en-dusuk-memur-maasi-kac-tl-olacak-3514202",
+   "saat": "20:51",
+   "tarih_iso": "2026-12-29T20:51:31+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
   {
    "id": "rss-https://www.cnnturk.com/ekonomi/aralik-ayi-enflasyon-beklentisi-aciklandi-ekonomistlerin-tahmini-yuzde-0-75-3516244",
    "baslik": "Aralık ayı enflasyon beklentisi açıklandı! Ekonomistlerin tahmini yüzde 0,75",
@@ -259,6 +378,106 @@
   }
  ],
  "yabanci": [
+  {
+   "id": "yab-https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "baslik": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "saat": "00:12",
+   "tarih_iso": "2026-12-30T00:12:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/netflix-vs-disney-valuation-comparison-and-pairs-trade-thesis-93CH-5106472",
+   "baslik": "Netflix vs. Disney: valuation comparison and pairs trade thesis",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/netflix-vs-disney-valuation-comparison-and-pairs-trade-thesis-93CH-5106472",
+   "saat": "23:52",
+   "tarih_iso": "2026-12-29T23:52:18+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/cinemark-vs-amc-outlook-and-fundamentals-for-movie-theater-stocks-93CH-5106471",
+   "baslik": "Cinemark vs. AMC: outlook and fundamentals for movie theater stocks",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/cinemark-vs-amc-outlook-and-fundamentals-for-movie-theater-stocks-93CH-5106471",
+   "saat": "23:52",
+   "tarih_iso": "2026-12-29T23:52:10+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/las-vegas-sands-stock-outlook-value-case-and-sector-context-93CH-5106468",
+   "baslik": "Las Vegas Sands stock outlook: value case and sector context",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/las-vegas-sands-stock-outlook-value-case-and-sector-context-93CH-5106468",
+   "saat": "23:49",
+   "tarih_iso": "2026-12-29T23:49:29+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/cxmts-fiveyear-market-impact-on-samsung-sk-hynix-and-micron-93CH-5106458",
+   "baslik": "CXMT’s five-year market impact on Samsung, SK Hynix and Micron",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/cxmts-fiveyear-market-impact-on-samsung-sk-hynix-and-micron-93CH-5106458",
+   "saat": "23:41",
+   "tarih_iso": "2026-12-29T23:41:17+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/kratos-vs-rocket-lab-how-the-two-space-stocks-compare-93CH-5106456",
+   "baslik": "Kratos vs Rocket Lab: how the two space stocks compare",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/kratos-vs-rocket-lab-how-the-two-space-stocks-compare-93CH-5106456",
+   "saat": "23:40",
+   "tarih_iso": "2026-12-29T23:40:54+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "yab-https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "baslik": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "saat": "21:43",
+   "tarih_iso": "2026-12-29T21:43:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "yab-https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+   "baslik": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+   "saat": "21:05",
+   "tarih_iso": "2026-12-29T21:05:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "yab-https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+   "baslik": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+   "kaynak": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+   "saat": "20:26",
+   "tarih_iso": "2026-12-29T20:26:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "yab-https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+   "baslik": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+   "kaynak": "CNBC",
+   "link": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+   "saat": "19:56",
+   "tarih_iso": "2026-12-29T19:56:12+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
   {
    "id": "yab-https://www.investing.com/news/stock-market-news/rigetti-stock-rises-after-108qubit-quantum-system-installed-in-india-5106116",
    "baslik": "Rigetti stock rises after 108-qubit quantum system installed in India",
@@ -492,6 +711,26 @@
  ],
  "altin_haber": [
   {
+   "id": "alt-https://tr.investing.com/news/stock-market-news/kanada-borsasnda-petrol-hisseleri-yukseldi-altn-madencileri-ve-esrar-sirketleri-geriledi-4206029",
+   "baslik": "Kanada borsasında petrol hisseleri yükseldi, altın madencileri ve esrar şirketleri geriledi",
+   "kaynak": "Investing TR",
+   "link": "https://tr.investing.com/news/stock-market-news/kanada-borsasnda-petrol-hisseleri-yukseldi-altn-madencileri-ve-esrar-sirketleri-geriledi-4206029",
+   "saat": "22:50",
+   "tarih_iso": "2026-12-29T22:50:09+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
+   "id": "alt-https://www.bloomberght.com/piyasa-ozeti-29-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799171",
+   "baslik": "Piyasa özeti: 29 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
+   "kaynak": "Bloomberg HT",
+   "link": "https://www.bloomberght.com/piyasa-ozeti-29-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799171",
+   "saat": "18:30",
+   "tarih_iso": "2026-12-29T18:30:12+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-30T00:26:14.953148+03:00"
+  },
+  {
    "id": "alt-https://www.investing.com/analysis/gold-and-silver-break-out-joining-copper-and-bitcoin-200694391",
    "baslik": "Gold and Silver Break Out, Joining Copper and Bitcoin",
    "kaynak": "Investing Emtia",
@@ -622,5 +861,5 @@
    "eklenme": "2026-12-29T16:57:40.484761+03:00"
   }
  ],
- "guncelleme": "2026-12-29T17:27:05.435882+03:00"
+ "guncelleme": "2026-12-30T00:26:14.953148+03:00"
 }
