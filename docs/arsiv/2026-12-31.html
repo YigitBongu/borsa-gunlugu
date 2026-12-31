@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borsa Günlüğü — 31 Aralık 2026, Perşembe</title>
+<meta name="description" content="BIST şirket haberleri, KAP bildirimleri, altın ve BES fon takibi — günde iki kez otomatik güncellenir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EFF2F6; --card:#FFFFFF; --ink:#17233A; --muted:#5B6778;
+  --navy:#1F3A6E; --gold:#9C7A1D; --up:#0B8457; --down:#C13A3A;
+  --line:#D9DFE8; --chip:#EAEEF4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);
+  font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--navy);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+
+/* masthead */
+header{background:var(--navy);color:#F4F7FC;padding:22px 0 18px}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(28px,5vw,44px);
+  letter-spacing:-.02em;line-height:1}
+.mast small{display:block;margin-top:6px;color:#B9C6DE;font-size:13px}
+.stamp{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;
+  text-transform:uppercase;border:1.5px solid #C8A94B;color:#E7CE85;
+  padding:6px 12px;border-radius:3px;transform:rotate(-2deg)}
+
+/* piyasa bandı */
+.band{background:#14264A;border-top:1px solid #2C4472;overflow-x:auto;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none}
+.band::-webkit-scrollbar{display:none}
+.band-ic{display:flex;gap:0;min-width:max-content;padding:0 16px}
+.tick{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#DCE5F4;
+  padding:10px 18px;border-right:1px solid #2C4472;white-space:nowrap}
+.tick b{font-weight:600;color:#8FA5CC;margin-right:8px}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--muted)}
+.band .up{color:#4FD79F} .band .down{color:#F08A8A}
+
+/* düzen */
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;padding:24px 0 8px}
+@media(max-width:840px){main{grid-template-columns:1fr}}
+section,.kart{background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:18px;margin-bottom:20px}
+h2{font-family:'Archivo',sans-serif;font-weight:800;font-size:17px;letter-spacing:.01em;
+  padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px;
+  display:flex;align-items:center;gap:8px}
+h2 .say{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12px;
+  color:var(--muted);margin-left:auto}
+
+/* haber listeleri */
+.ml{list-style:none}
+.ml li{padding:10px 0;border-bottom:1px dashed var(--line)}
+.ml li:last-child{border-bottom:none}
+.ml .b{font-weight:600;font-size:14.5px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px;align-items:center}
+.meta .kay{font-size:12px;color:var(--muted)}
+.chip{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;
+  background:var(--chip);color:var(--navy);padding:2px 7px;border-radius:3px}
+.chip.kat{background:#F3EDDC;color:var(--gold)}
+
+/* özet */
+.ozet{border-left:4px solid var(--gold)}
+.ozet p{font-size:15px}
+
+/* tablolar */
+table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{padding:6px 4px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:500;
+  color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+td.num,th.num{text-align:right;font-family:'IBM Plex Mono',monospace}
+tr:last-child td{border-bottom:none}
+.altlik{font-size:11.5px;color:var(--muted);margin-top:10px}
+
+/* altın kartı */
+.buyuk{font-family:'IBM Plex Mono',monospace;font-size:26px;font-weight:600}
+.buyuk small{font-size:13px;color:var(--muted);font-weight:400}
+.gridd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.gridd div{background:var(--chip);border-radius:6px;padding:8px;text-align:center}
+.gridd b{display:block;font-family:'IBM Plex Mono',monospace;font-size:14px}
+.gridd span{font-size:11px;color:var(--muted)}
+.yorum{margin-top:12px;font-size:13.5px;color:#33415C;border-top:1px dashed var(--line);padding-top:10px}
+
+/* yabancı basın & altın haberleri — görsel ayrım */
+.yabanci{border-left:4px solid var(--navy)}
+.yabanci h2::before{content:"◷ ";color:var(--navy);font-weight:400}
+.altin-h{border-left:4px solid var(--gold)}
+.altin-h h2::before{content:"◆ ";color:var(--gold);font-weight:400}
+
+.ornek-serit{background:#8A1C1C;color:#fff;text-align:center;padding:8px 12px;
+  font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.08em;
+  text-transform:uppercase;font-weight:600}
+footer{padding:16px 0 40px;color:var(--muted);font-size:12.5px;line-height:1.7}
+.bos{color:var(--muted);font-size:13.5px;padding:6px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<div><h1>Borsa Günlüğü</h1>
+<small>31 Aralık 2026, Perşembe · Son güncelleme 16:28 (TSİ) · Haberler gün boyu birikir, her sabah sıfırlanır</small></div>
+<div class="stamp">Sabah Baskısı</div>
+</div></header><div class="band"><div class="wrap band-ic"><div class="tick"><b>BIST 100</b>11.638,36 <span class="up">+1,05%</span></div><div class="tick"><b>BIST 30</b>14.743,16 <span class="up">+1,07%</span></div><div class="tick"><b>GRAM ALTIN</b>5.939,24 ₺ <span class="up">+1,13%</span></div><div class="tick"><b>USD/TRY</b>51,8325</div><div class="tick"><b>ONS</b>3.564,00 $</div></div></div><div class="wrap"><main><div><section><h2>KAP Bildirimleri <span class="say">0</span></h2><p class="bos">Bu pencerede BIST 100 şirketlerinden ilgili bildirim bulunamadı (veya KAP kaynağına ulaşılamadı).</p></section><section><h2>Şirket Haberleri <span class="say">5</span></h2><ul class="ml"><li><a class="b" href="https://www.cnnturk.com/ekonomi/migros-ve-carrefoursa-yilbasi-sepeti-fiyatlari-2027-sirketler-icin-toplu-yilbasi-kumanyasi-fiyatlari-yilbasi-paketi-ve-gida-seti-3511889" target="_blank" rel="noopener">MİGROS VE CARREFOURSA YILBAŞI SEPETİ FİYATLARI 2027: Şirketler için toplu yılbaşı kumanyası fiyatları - Yılbaşı paketi ve gıda seti içerikleri</a><div class="meta"><span class="chip">MGROS</span><span class="kay">CNN Türk Ekonomi</span><span class="kay">18:03</span></div></li><li><a class="b" href="https://www.bloomberght.com/garanti-bbva-ve-ifc-den-sentetik-sekuritizasyon-islemi-3799317" target="_blank" rel="noopener">Garanti BBVA ve IFC&#x27;den sentetik seküritizasyon işlemi</a><div class="meta"><span class="chip">GARAN</span><span class="kay">Bloomberg HT</span><span class="kay">10:47</span></div></li><li><a class="b" href="https://www.haberturk.com/ekonomi/garanti-bbva-ve-ifc-den-turkiye-de-ilk-sentetik-sekuritizasyon-islemi-3939132" target="_blank" rel="noopener">Garanti BBVA ve IFC&#x27;den Türkiye&#x27;de ilk sentetik seküritizasyon işlemi</a><div class="meta"><span class="chip">GARAN</span><span class="kay">Habertürk Ekonomi</span><span class="kay">10:40</span></div></li><li><a class="b" href="https://www.bloomberght.com/otokar-a-yeni-ihracat-sozlesmesi-3799299" target="_blank" rel="noopener">Otokar&#x27;a yeni ihracat sözleşmesi</a><div class="meta"><span class="chip">OTKAR</span><span class="kay">Bloomberg HT</span><span class="kay">08:47</span></div></li><li><a class="b" href="https://www.bloomberght.com/halkbank-in-esnaf-kredilerinde-ucret-ve-komisyonlara-sinir-3799292" target="_blank" rel="noopener">Halkbank&#x27;ın esnaf kredilerinde ücret ve komisyonlara sınır</a><div class="meta"><span class="chip">HALKB</span><span class="kay">Bloomberg HT</span><span class="kay">07:52</span></div></li></ul></section><section><h2>Makro &amp; Piyasa <span class="say">12</span></h2><ul class="ml"><li><a class="b" href="https://www.cnnturk.com/ekonomi/aralik-ayi-enflasyonu-ne-zaman-aciklanacak-emekli-ve-memur-zammi-kira-artisi-o-gun-netlesecek-tuik-enflasyon-verisi-4-ocakta-saat-kacta-3517464" target="_blank" rel="noopener">ARALIK AYI ENFLASYONU NE ZAMAN AÇIKLANACAK? Emekli ve Memur Zammı, Kira Artışı O Gün Netleşecek - TÜİK Enflasyon Verisi 4 Ocak&#x27;ta Saat Kaçta?</a><div class="meta"><span class="kay">CNN Türk Ekonomi</span><span class="kay">18:04</span></div></li><li><a class="b" href="https://www.haberturk.com/ekonomi/merkez-bankasi-rezervleri-146-4-milyar-dolar-oldu-3939228" target="_blank" rel="noopener">Merkez Bankası rezervlerinde artış</a><div class="meta"><span class="kay">Habertürk Ekonomi</span><span class="kay">15:51</span></div></li><li><a class="b" href="https://www.haberturk.com/ekonomi/nispi-vergi-dusuruludu-maktu-vergi-ardirildi-vergi-yuku-ayni-kaldi-3939214" target="_blank" rel="noopener">Sigarada enflasyon düzenlemesi</a><div class="meta"><span class="kay">Habertürk Ekonomi</span><span class="kay">15:32</span></div></li><li><a class="b" href="https://www.bloomberght.com/tcmb-rezervlerinde-toparlanma-3799351" target="_blank" rel="noopener">TCMB rezervlerinde toparlanma</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">14:53</span></div></li><li><a class="b" href="https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-146-4-milyar-dolar-oldu/4176980" target="_blank" rel="noopener">Merkez Bankası rezervleri 146,4 milyar dolar oldu</a><div class="meta"><span class="kay">AA Ekonomi</span><span class="kay">14:48</span></div></li><li><a class="b" href="https://www.dunya.com/foto-galeri/ekonomi/2026nin-yatirim-karnesi-altin-dolar-borsa-mevduat-ve-bitcoin-ne-kazandirdi-hangi-yatirim-araci-enflasyonu-yendi-galeri-852761" target="_blank" rel="noopener">2026&#x27;nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?</a><div class="meta"><span class="kay">Dünya</span><span class="kay">14:45</span></div></li><li><a class="b" href="https://www.dunya.com/ekonomik-veriler/merkez-bankasinin-rezervleri-yukseldi-haftalik-artis-31-milyar-dolar-haberi-852759" target="_blank" rel="noopener">Merkez Bankası&#x27;nın rezervleri yükseldi: Haftalık artış 3,1 milyar dolar</a><div class="meta"><span class="kay">Dünya</span><span class="kay">14:40</span></div></li><li><a class="b" href="https://www.dunya.com/ekonomi/bursada-2027nin-yatirim-gundemi-75-elektrikli-otobus-32-milyar-tllik-sosyal-butce-haberi-852753" target="_blank" rel="noopener">Bursa&#x27;da 2027&#x27;nin yatırım gündemi: 75 elektrikli otobüs, 3,2 milyar TL&#x27;lik sosyal bütçe</a><div class="meta"><span class="kay">Dünya</span><span class="kay">13:29</span></div></li><li><a class="b" href="https://www.aa.com.tr/tr/ekonomi/cumhurbaskanligi-yatirim-ve-finans-ofisi-baskani-daglioglu-turkiyeye-9-3-milyar-dolar-civari-dogrudan-yatirim-geldi/4176596" target="_blank" rel="noopener">Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu: Türkiye&#x27;ye 9,3 milyar dolar civarı doğrudan yatırım geldi</a><div class="meta"><span class="kay">AA Ekonomi</span><span class="kay">11:12</span></div></li><li><a class="b" href="https://www.bloomberght.com/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazete-de-3799320" target="_blank" rel="noopener">2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete&#x27;de</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">11:08</span></div></li><li><a class="b" href="https://www.bloomberght.com/dolar-ne-kadar-oldu-31-aralik-2026-dolar-kurunda-son-durum-ne-pkh2-3799304" target="_blank" rel="noopener">Dolar ne kadar oldu? 31 Aralık 2026, Dolar kurunda son durum ne?</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">09:30</span></div></li><li><a class="b" href="https://www.aa.com.tr/tr/ekonomi/devlet-tahvili-ve-hazine-bonosu-gelirlerinde-yuzde-sifir-tevkifat-uygulamasi-bir-yil-uzatildi/4176416" target="_blank" rel="noopener">Devlet tahvili ve hazine bonosu gelirlerinde yüzde sıfır tevkifat uygulaması bir yıl uzatıldı</a><div class="meta"><span class="kay">AA Ekonomi</span><span class="kay">09:24</span></div></li></ul></section><section class="yabanci"><h2>Yabancı Basın <span class="say">16</span></h2><ul class="ml"><li><a class="b" href="https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html" target="_blank" rel="noopener">Copper prices surge as Trump puts 15% tariff on refined product</a><div class="meta"><span class="kay">CNBC</span><span class="kay">16:11</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html" target="_blank" rel="noopener">Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years</a><div class="meta"><span class="kay">CNBC</span><span class="kay">16:02</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/top-cybersecurity-stocks-to-watch-for-2027-panw-crwd-and-ftnt-93CH-5108715" target="_blank" rel="noopener">Top cybersecurity stocks to watch for 2027: PANW, CRWD and FTNT</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">15:58</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories" target="_blank" rel="noopener">The unlikely driver of value stocks’ dramatic outperformance this year</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">15:48</span></div></li><li><a class="b" href="https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-017-5108703" target="_blank" rel="noopener">Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.17%</a><div class="meta"><span class="kay">Investing.com</span><span class="kay">15:45</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories" target="_blank" rel="noopener">Forget the ‘death cross.’ The stock market just flashed a buy signal.</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">15:31</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories" target="_blank" rel="noopener">Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">15:31</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories" target="_blank" rel="noopener">After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">15:30</span></div></li><li><a class="b" href="https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1" target="_blank" rel="noopener">Oil rises as Trump considers new strikes on Iran</a><div class="meta"><span class="kay">FT</span><span class="kay">15:02</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories" target="_blank" rel="noopener">Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">15:00</span></div></li><li><a class="b" href="https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories" target="_blank" rel="noopener">Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’</a><div class="meta"><span class="kay">MarketWatch</span><span class="kay">14:40</span></div></li><li><a class="b" href="https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1" target="_blank" rel="noopener">Copper surges after Trump imposes new tariff</a><div class="meta"><span class="kay">FT</span><span class="kay">12:49</span></div></li><li><a class="b" href="https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Household energy bills forecast to fall in spring - but by just 1%</a><div class="meta"><span class="kay">BBC Business</span><span class="kay">12:21</span></div></li><li><a class="b" href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Trump signs legislation to ban Chinese cars from US market</a><div class="meta"><span class="kay">BBC Business</span><span class="kay">10:20</span></div></li><li><a class="b" href="https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html" target="_blank" rel="noopener">Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs</a><div class="meta"><span class="kay">CNBC</span><span class="kay">09:00</span></div></li><li><a class="b" href="https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1" target="_blank" rel="noopener">Activist short sellers enjoy revival as AI trade unravels</a><div class="meta"><span class="kay">FT</span><span class="kay">08:00</span></div></li></ul></section><section class="altin-h"><h2>Altın Haberleri <span class="say">6</span></h2><ul class="ml"><li><a class="b" href="https://www.investing.com/analysis/gold-needs-a-57-rally-to-revisit-its-january-high-200694485" target="_blank" rel="noopener">Gold Needs a 57% Rally to Revisit Its January High</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.investing.com/analysis/gold-bears-eye-new-lows-in-2027-as-congress-may-rein-in-trump-200694482" target="_blank" rel="noopener">Gold Bears Eye New Lows in 2027 as Congress May Rein In Trump</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.investing.com/analysis/golds-technical-outlook-points-to-a-potential-retest-of-april-2025-lows-200694451" target="_blank" rel="noopener">Gold’s Technical Outlook Points to a Potential Retest of April 2025 Lows</a><div class="meta"><span class="kay">Investing Emtia</span></div></li><li><a class="b" href="https://www.dunya.com/foto-galeri/ekonomi/2026nin-yatirim-karnesi-altin-dolar-borsa-mevduat-ve-bitcoin-ne-kazandirdi-hangi-yatirim-araci-enflasyonu-yendi-galeri-852761" target="_blank" rel="noopener">2026&#x27;nın yatırım karnesi: Altın, dolar, borsa, mevduat ve Bitcoin ne kazandırdı? Hangi yatırım aracı enflasyonu yendi?</a><div class="meta"><span class="kay">Dünya</span><span class="kay">14:45</span></div></li><li><a class="b" href="https://www.bloomberght.com/altin-2013-ten-beri-en-kotu-yilini-geride-birakiyor-3799319" target="_blank" rel="noopener">Altın, 2013&#x27;ten beri en kötü yılını geride bırakıyor</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">11:05</span></div></li><li><a class="b" href="https://www.bloomberght.com/gram-altinda-son-durum-ne-31-aralik-2026-persembe-altin-fiyatlari-pkh1-3799307" target="_blank" rel="noopener">Gram altında son durum ne? 31 Aralık 2026 Perşembe altın fiyatları…</a><div class="meta"><span class="kay">Bloomberg HT</span><span class="kay">10:00</span></div></li></ul></section></div><aside><div class="kart"><h2>BIST 100 — Günün Uçları</h2>
+<table><thead><tr><th>Yükselen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">FENER</span></td><td class="num">2,16</td><td class="num up">+8,54%</td></tr><tr><td><span class="chip">PENTA</span></td><td class="num">9,32</td><td class="num up">+6,03%</td></tr><tr><td><span class="chip">TUPRS</span></td><td class="num">372,00</td><td class="num up">+3,98%</td></tr><tr><td><span class="chip">OTKAR</span></td><td class="num">300,00</td><td class="num up">+3,72%</td></tr><tr><td><span class="chip">KZBGY</span></td><td class="num">1,15</td><td class="num up">+3,60%</td></tr></tbody></table>
+<table style="margin-top:12px"><thead><tr><th>Düşen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">KONTR</span></td><td class="num">1,54</td><td class="num down">-9,94%</td></tr><tr><td><span class="chip">SELEC</span></td><td class="num">112,10</td><td class="num down">-6,04%</td></tr><tr><td><span class="chip">ASTOR</span></td><td class="num">135,20</td><td class="num down">-5,19%</td></tr><tr><td><span class="chip">CIMSA</span></td><td class="num">38,20</td><td class="num down">-2,90%</td></tr><tr><td><span class="chip">BRSAN</span></td><td class="num">652,50</td><td class="num down">-2,03%</td></tr></tbody></table></div><div class="kart"><h2>BIST 30 — Günün Uçları</h2>
+<table><thead><tr><th>Yükselen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">TUPRS</span></td><td class="num">372,00</td><td class="num up">+3,98%</td></tr><tr><td><span class="chip">HEKTS</span></td><td class="num">1,56</td><td class="num up">+2,63%</td></tr><tr><td><span class="chip">SASA</span></td><td class="num">1,32</td><td class="num up">+2,33%</td></tr><tr><td><span class="chip">ASELS</span></td><td class="num">402,00</td><td class="num up">+1,84%</td></tr><tr><td><span class="chip">MGROS</span></td><td class="num">422,50</td><td class="num up">+1,75%</td></tr></tbody></table>
+<table style="margin-top:12px"><thead><tr><th>Düşen</th><th class="num">Fiyat</th><th class="num">Değişim</th></tr></thead>
+<tbody><tr><td><span class="chip">KONTR</span></td><td class="num">1,54</td><td class="num down">-9,94%</td></tr><tr><td><span class="chip">ASTOR</span></td><td class="num">135,20</td><td class="num down">-5,19%</td></tr><tr><td><span class="chip">EKGYO</span></td><td class="num">15,66</td><td class="num down">-1,51%</td></tr><tr><td><span class="chip">GARAN</span></td><td class="num">141,10</td><td class="num down">-0,77%</td></tr><tr><td><span class="chip">ENKAI</span></td><td class="num">80,95</td><td class="num down">-0,43%</td></tr></tbody></table></div><div class="kart"><h2>Altın</h2><div class="buyuk">5.939,24 ₺ <small>/ gram</small></div><div class="gridd"><div><b class="up">+1,13%</b><span>1 gün</span></div><div><b class="down">-0,85%</b><span>1 hafta</span></div><div><b class="up">+0,18%</b><span>1 ay</span></div></div><p class="altlik">Ons: 3.564,00 $ · USD/TRY: 51,8325 · gram = ons ÷ 31,10 × kur</p></div><div class="kart"><h2>BES Fonlarım</h2><table><thead><tr><th>Fon</th><th class="num">Fiyat</th><th class="num">1G</th><th class="num">1A</th></tr></thead><tbody><tr><td><span class="chip">GEL</span></td><td class="num">0,504065</td><td class="num up">+0,09%</td><td class="num up">+2,97%</td></tr><tr><td><span class="chip">GHA</span></td><td class="num">0,682829</td><td class="num down">-1,03%</td><td class="num down">-1,92%</td></tr></tbody></table><p class="altlik">GEL: GARANTİ EMEKLİLİK VE HAYAT A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU · GHA: GARANTİ EMEKLİLİK VE HAYAT A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU</p></div></aside></main><footer>
+Kaynaklar: KAP, TEFAS, Yahoo Finance ve RSS haber akışları. Bu sayfa otomatik derlenir;
+veriler gecikmeli veya eksik olabilir. İçerik bilgilendirme amaçlıdır, <b>yatırım tavsiyesi değildir</b>.
+<br>Borsa Günlüğü · GitHub Actions ile gün boyu güncellenir. · <a href="./"><b>Geçmiş bültenler →</b></a>
+</footer></div></body></html>
