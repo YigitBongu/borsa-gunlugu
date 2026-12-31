@@ -1,6 +1,20 @@
 {
  "tarih": "2026-12-31",
- "kap": [],
+ "kap": [
+  {
+   "id": "kap-my-ISGYO-202612311622",
+   "baslik": "İŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. — Değerleme Raporu",
+   "sirket": "İŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+   "kodlar": [
+    "ISGYO"
+   ],
+   "kategori": "Bildirim",
+   "saat": "16:22",
+   "tarih_iso": "2026-12-31T16:22:00+03:00",
+   "link": "https://finans.mynet.com/borsa/kaphaberleri/",
+   "eklenme": "2026-12-31T16:49:13.525801+03:00"
+  }
+ ],
  "sirket": [
   {
    "id": "rss-https://www.cnnturk.com/ekonomi/migros-ve-carrefoursa-yilbasi-sepeti-fiyatlari-2027-sirketler-icin-toplu-yilbasi-kumanyasi-fiyatlari-yilbasi-paketi-ve-gida-seti-3511889",
@@ -73,6 +87,26 @@
    "tarih_iso": "2026-12-31T18:04:44+03:00",
    "kodlar": [],
    "eklenme": "2026-12-31T16:28:44.713703+03:00"
+  },
+  {
+   "id": "rss-https://www.cnnturk.com/ekonomi/borsa-yilbasinda-acik-mi-1-ocakta-bistte-islem-yapilacak-mi-31-aralik-persembe-borsa-istanbul-yarim-gun-mu-tam-gun-mu-3516345",
+   "baslik": "Borsa yılbaşında açık mı? 1 Ocak'ta BIST'te işlem yapılacak mı? 31 Aralık Perşembe Borsa İstanbul yarım gün mü, tam gün mü?",
+   "kaynak": "CNN Türk Ekonomi",
+   "link": "https://www.cnnturk.com/ekonomi/borsa-yilbasinda-acik-mi-1-ocakta-bistte-islem-yapilacak-mi-31-aralik-persembe-borsa-istanbul-yarim-gun-mu-tam-gun-mu-3516345",
+   "saat": "18:03",
+   "tarih_iso": "2026-12-31T18:03:30+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-31T16:49:13.525801+03:00"
+  },
+  {
+   "id": "rss-https://www.dunya.com/ekonomi/morgan-stanleyden-fed-icin-dikkat-ceken-tahmin-haberi-852766",
+   "baslik": "Morgan Stanley'den Fed için dikkat çeken tahmin",
+   "kaynak": "Dünya",
+   "link": "https://www.dunya.com/ekonomi/morgan-stanleyden-fed-icin-dikkat-ceken-tahmin-haberi-852766",
+   "saat": "16:27",
+   "tarih_iso": "2026-12-31T16:27:00+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-31T16:49:13.525801+03:00"
   },
   {
    "id": "rss-https://www.haberturk.com/ekonomi/merkez-bankasi-rezervleri-146-4-milyar-dolar-oldu-3939228",
@@ -186,6 +220,16 @@
   }
  ],
  "yabanci": [
+  {
+   "id": "yab-https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+   "baslik": "FTSE 100 today: Stocks inch up as Antofagasta leads miners; posts 6th yearly gain",
+   "kaynak": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+   "saat": "16:30",
+   "tarih_iso": "2026-12-31T16:30:28+03:00",
+   "kodlar": [],
+   "eklenme": "2026-12-31T16:49:13.525801+03:00"
+  },
   {
    "id": "yab-https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
    "baslik": "Copper prices surge as Trump puts 15% tariff on refined product",
@@ -349,6 +393,16 @@
  ],
  "altin_haber": [
   {
+   "id": "alt-https://www.investing.com/analysis/will-billions-in-fund-trades-boost-gold-silver-and-oil-in-january-200694509",
+   "baslik": "Will Billions in Fund Trades Boost Gold, Silver and Oil in January?",
+   "kaynak": "Investing Emtia",
+   "link": "https://www.investing.com/analysis/will-billions-in-fund-trades-boost-gold-silver-and-oil-in-january-200694509",
+   "saat": "",
+   "tarih_iso": "",
+   "kodlar": [],
+   "eklenme": "2026-12-31T16:49:13.525801+03:00"
+  },
+  {
    "id": "alt-https://www.investing.com/analysis/gold-needs-a-57-rally-to-revisit-its-january-high-200694485",
    "baslik": "Gold Needs a 57% Rally to Revisit Its January High",
    "kaynak": "Investing Emtia",
@@ -409,5 +463,5 @@
    "eklenme": "2026-12-31T16:28:44.713703+03:00"
   }
  ],
- "guncelleme": "2026-12-31T16:28:44.713703+03:00"
+ "guncelleme": "2026-12-31T16:49:13.525801+03:00"
 }
